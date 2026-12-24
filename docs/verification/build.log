@@ -1,0 +1,446 @@
+Started 2026-12-24T19:07:55.175793Z
+Package: 155 files, 993715 bytes. Lean: 136 files, maximum 996 lines.
+Challenge: 996 lines, 76815 bytes. 82 statement slots, none in proof files.
+Solution: 132 modules, all reachable from Solution.
+Lean SHA256   41d155aad59cb60197e07c8c8fad5f5caf18825636dc9de7bdac2bb5689c7298
+Inputs SHA256 068616893d08a44029400b9e92a0b6198449f52a0cb269bcd11925b4a727ff54
+Up to 2 worker(s), one thread per Lean worker, PYTHONHASHSEED=0.
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+All 9 pinned dependency trees clean. Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842.
+Starting cached Mathlib preflight
+All targets up-to-date (18249 jobs).
+Completed cached Mathlib preflight in 22.58 s
+Build directory: .lake/verify-pv_iwdy9
+Starting Challenge
+⚠ [18250/18252] Built Challenge (9.9s)
+warning: Challenge.lean:428:8: declaration uses `sorry`
+warning: Challenge.lean:431:8: declaration uses `sorry`
+warning: Challenge.lean:434:8: declaration uses `sorry`
+warning: Challenge.lean:439:8: declaration uses `sorry`
+warning: Challenge.lean:442:8: declaration uses `sorry`
+warning: Challenge.lean:446:8: declaration uses `sorry`
+warning: Challenge.lean:450:8: declaration uses `sorry`
+warning: Challenge.lean:454:8: declaration uses `sorry`
+warning: Challenge.lean:460:8: declaration uses `sorry`
+warning: Challenge.lean:465:8: declaration uses `sorry`
+warning: Challenge.lean:468:8: declaration uses `sorry`
+warning: Challenge.lean:473:8: declaration uses `sorry`
+warning: Challenge.lean:478:8: declaration uses `sorry`
+warning: Challenge.lean:483:8: declaration uses `sorry`
+warning: Challenge.lean:490:8: declaration uses `sorry`
+warning: Challenge.lean:499:8: declaration uses `sorry`
+warning: Challenge.lean:503:8: declaration uses `sorry`
+warning: Challenge.lean:508:8: declaration uses `sorry`
+warning: Challenge.lean:512:8: declaration uses `sorry`
+warning: Challenge.lean:518:8: declaration uses `sorry`
+warning: Challenge.lean:523:8: declaration uses `sorry`
+warning: Challenge.lean:532:8: declaration uses `sorry`
+warning: Challenge.lean:535:8: declaration uses `sorry`
+warning: Challenge.lean:543:8: declaration uses `sorry`
+warning: Challenge.lean:550:8: declaration uses `sorry`
+warning: Challenge.lean:559:8: declaration uses `sorry`
+warning: Challenge.lean:568:8: declaration uses `sorry`
+warning: Challenge.lean:572:8: declaration uses `sorry`
+warning: Challenge.lean:579:8: declaration uses `sorry`
+warning: Challenge.lean:587:8: declaration uses `sorry`
+warning: Challenge.lean:596:8: declaration uses `sorry`
+warning: Challenge.lean:602:8: declaration uses `sorry`
+warning: Challenge.lean:609:8: declaration uses `sorry`
+warning: Challenge.lean:618:8: declaration uses `sorry`
+warning: Challenge.lean:626:8: declaration uses `sorry`
+warning: Challenge.lean:635:8: declaration uses `sorry`
+warning: Challenge.lean:640:8: declaration uses `sorry`
+warning: Challenge.lean:647:8: declaration uses `sorry`
+warning: Challenge.lean:654:8: declaration uses `sorry`
+warning: Challenge.lean:658:8: declaration uses `sorry`
+warning: Challenge.lean:668:8: declaration uses `sorry`
+warning: Challenge.lean:673:8: declaration uses `sorry`
+warning: Challenge.lean:676:8: declaration uses `sorry`
+warning: Challenge.lean:682:8: declaration uses `sorry`
+warning: Challenge.lean:695:8: declaration uses `sorry`
+warning: Challenge.lean:707:8: declaration uses `sorry`
+warning: Challenge.lean:725:8: declaration uses `sorry`
+warning: Challenge.lean:737:8: declaration uses `sorry`
+warning: Challenge.lean:746:8: declaration uses `sorry`
+warning: Challenge.lean:754:8: declaration uses `sorry`
+warning: Challenge.lean:765:8: declaration uses `sorry`
+warning: Challenge.lean:773:8: declaration uses `sorry`
+warning: Challenge.lean:778:8: declaration uses `sorry`
+warning: Challenge.lean:798:8: declaration uses `sorry`
+warning: Challenge.lean:805:8: declaration uses `sorry`
+warning: Challenge.lean:812:8: declaration uses `sorry`
+warning: Challenge.lean:826:8: declaration uses `sorry`
+warning: Challenge.lean:844:8: declaration uses `sorry`
+warning: Challenge.lean:850:8: declaration uses `sorry`
+warning: Challenge.lean:854:8: declaration uses `sorry`
+warning: Challenge.lean:859:8: declaration uses `sorry`
+warning: Challenge.lean:867:8: declaration uses `sorry`
+warning: Challenge.lean:873:8: declaration uses `sorry`
+warning: Challenge.lean:880:8: declaration uses `sorry`
+warning: Challenge.lean:885:8: declaration uses `sorry`
+warning: Challenge.lean:891:8: declaration uses `sorry`
+warning: Challenge.lean:895:8: declaration uses `sorry`
+warning: Challenge.lean:900:8: declaration uses `sorry`
+warning: Challenge.lean:905:8: declaration uses `sorry`
+warning: Challenge.lean:912:8: declaration uses `sorry`
+warning: Challenge.lean:918:8: declaration uses `sorry`
+warning: Challenge.lean:921:8: declaration uses `sorry`
+warning: Challenge.lean:927:8: declaration uses `sorry`
+warning: Challenge.lean:933:8: declaration uses `sorry`
+warning: Challenge.lean:939:8: declaration uses `sorry`
+warning: Challenge.lean:944:8: declaration uses `sorry`
+warning: Challenge.lean:949:8: declaration uses `sorry`
+warning: Challenge.lean:957:8: declaration uses `sorry`
+warning: Challenge.lean:967:8: declaration uses `sorry`
+warning: Challenge.lean:975:8: declaration uses `sorry`
+warning: Challenge.lean:981:8: declaration uses `sorry`
+warning: Challenge.lean:986:8: declaration uses `sorry`
+Build completed successfully (18252 jobs).
+Completed Challenge in 19.16 s
+Starting Solution
+✔ [18250/18514] Built Pinch.UnitForms (12s)
+✔ [18251/18514] Built Pinch.Defs (12s)
+✔ [18254/18514] Built Pinch.Square (7.5s)
+✔ [18255/18514] Built Pinch.Barrier (9.6s)
+✔ [18256/18514] Built Pinch.Vertex (6.4s)
+✔ [18257/18514] Built Pinch.Compactness (5.4s)
+✔ [18259/18514] Built Pinch.Evolution (5.6s)
+✔ [18264/18514] Built Pinch.Basic (5.8s)
+✔ [18265/18514] Built Pinch.Tensor (5.5s)
+✔ [18266/18514] Built Pinch.Shells (6.9s)
+✔ [18267/18514] Built Pinch.Wave (5.9s)
+✔ [18272/18514] Built Pinch.WeightedBarrier (8.4s)
+✔ [18274/18514] Built Pinch.Range (7.8s)
+✔ [18275/18514] Built Pinch.UV (7.7s)
+✔ [18276/18514] Built Pinch.Dyadic (8.2s)
+✔ [18280/18514] Built Pinch.CellNorm (7.6s)
+✔ [18282/18514] Built Pinch.Atom (6.6s)
+✔ [18284/18514] Built Pinch.Depth (7.4s)
+✔ [18286/18514] Built Pinch.CellLR (5.7s)
+✔ [18287/18514] Built Pinch.Drude (6.1s)
+✔ [18290/18514] Built Pinch.Resolvent (6.6s)
+✔ [18292/18514] Built Pinch.LayerSums (4.0s)
+✔ [18294/18514] Built Pinch.CellSupport (5.0s)
+✔ [18296/18514] Built Pinch.Weak (7.2s)
+✔ [18298/18514] Built Pinch.Active (6.5s)
+✔ [18300/18514] Built Pinch.Layer (9.6s)
+✔ [18302/18514] Built Pinch.BoxLayers (8.4s)
+✔ [18303/18514] Built Pinch.Spectral (7.7s)
+✔ [18304/18514] Built Pinch.Fourier (7.2s)
+✔ [18308/18514] Built Pinch.Band (7.0s)
+✔ [18309/18514] Built Pinch.CutTensor (5.9s)
+✔ [18310/18514] Built Pinch.Local (7.2s)
+✔ [18311/18514] Built Pinch.Taper (7.2s)
+✔ [18314/18514] Built Pinch.Cauchy (5.1s)
+✔ [18318/18514] Built Pinch.Pulse (5.5s)
+✔ [18319/18514] Built Pinch.Kubo (5.4s)
+✔ [18320/18514] Built Pinch.Discrete (5.3s)
+✔ [18322/18514] Built Pinch.Retarded (6.7s)
+✔ [18325/18514] Built Pinch.Bootstrap (7.3s)
+✔ [18328/18514] Built Pinch.Probe (5.6s)
+✔ [18329/18514] Built Pinch.Worldline (5.2s)
+✔ [18332/18514] Built Pinch.PureAtoms (4.9s)
+✔ [18333/18514] Built Pinch.Cutoff (6.5s)
+✔ [18336/18514] Built Pinch.Lines (4.4s)
+✔ [18337/18514] Built Pinch.Cone (5.2s)
+✔ [18338/18514] Built Pinch.Frequency (4.9s)
+✔ [18341/18514] Built Pinch.Winding (4.9s)
+✔ [18343/18514] Built Pinch.Moment (4.0s)
+✔ [18346/18514] Built Pinch.Log (5.9s)
+✔ [18347/18514] Built Pinch.Ward (5.6s)
+✔ [18350/18514] Built Pinch.BoxKernel (6.3s)
+✔ [18351/18514] Built Pinch.Tail (5.3s)
+✔ [18354/18514] Built Pinch.RandomPhase (9.8s)
+✔ [18355/18514] Built Pinch.Structure (6.2s)
+✔ [18356/18514] Built Pinch.Dini (6.6s)
+✔ [18357/18514] Built Pinch.Endpoint (6.7s)
+✔ [18362/18514] Built Pinch.Commutator (6.1s)
+✔ [18364/18514] Built Pinch.Sum (6.5s)
+✔ [18365/18514] Built Pinch.Process (4.9s)
+✔ [18367/18514] Built Pinch.Scaling (5.4s)
+✔ [18370/18514] Built Pinch.Static (5.8s)
+✔ [18372/18514] Built Pinch.Moves (5.4s)
+✔ [18374/18514] Built Pinch.Tilt (6.9s)
+✔ [18375/18514] Built Pinch.Bulk (5.9s)
+✔ [18378/18514] Built Pinch.Dynamic (6.4s)
+✔ [18379/18514] Built Pinch.Soft (5.9s)
+✔ [18380/18514] Built Pinch.Exclusion (5.7s)
+✔ [18384/18514] Built Pinch.Thermodynamic (5.5s)
+✔ [18385/18514] Built Pinch.Chernoff (5.1s)
+✔ [18388/18514] Built Pinch.AllLag (5.6s)
+✔ [18390/18514] Built Pinch.Markov (5.8s)
+✔ [18392/18514] Built Pinch.Characteristic (7.4s)
+✔ [18394/18514] Built Pinch.Pressure (7.7s)
+✔ [18396/18514] Built Pinch.CutBox (6.0s)
+✔ [18398/18514] Built Pinch.Smooth (6.1s)
+✔ [18400/18514] Built Pinch.Penalty (5.7s)
+✔ [18402/18514] Built Pinch.MatrixProbe (6.0s)
+✔ [18404/18514] Built Pinch.EnergyFloor (5.0s)
+✔ [18406/18514] Built Pinch.Partition (5.5s)
+✔ [18408/18514] Built Pinch.Lehmann (5.6s)
+✔ [18410/18514] Built Pinch.Separate (5.1s)
+✔ [18412/18514] Built Pinch.Laplace (5.2s)
+✔ [18414/18514] Built Pinch.GroundCut (5.0s)
+✔ [18416/18514] Built Pinch.State (5.8s)
+✔ [18418/18514] Built Pinch.Pair (5.0s)
+✔ [18420/18514] Built Pinch.Support (14s)
+✔ [18422/18514] Built Pinch.Contact (6.0s)
+✔ [18424/18514] Built Pinch.Duhamel (7.9s)
+✔ [18426/18514] Built Pinch.CellPlanar (5.5s)
+✔ [18428/18514] Built Pinch.Peierls (5.4s)
+✔ [18430/18514] Built Pinch.Window (6.8s)
+✔ [18432/18514] Built Pinch.Difference (7.8s)
+✔ [18433/18514] Built Pinch.Planar (6.1s)
+✔ [18436/18514] Built Pinch.Passivity (5.8s)
+✔ [18437/18514] Built Pinch.Transition (5.6s)
+✔ [18440/18514] Built Pinch.Grid (6.5s)
+✔ [18442/18514] Built Pinch.PathBox (7.6s)
+✔ [18444/18514] Built Pinch.Torus (7.3s)
+✔ [18446/18514] Built Pinch.Channels (7.1s)
+✔ [18448/18514] Built Pinch.Closed (7.9s)
+✔ [18450/18514] Built Pinch.NoElastic (8.5s)
+✔ [18451/18514] Built Pinch.CellSpectral (8.1s)
+✔ [18454/18514] Built Pinch.WindowWard (8.1s)
+✔ [18456/18514] Built Pinch.SquareLimit (7.0s)
+✔ [18458/18514] Built Pinch.ShortTime (7.4s)
+✔ [18460/18514] Built Pinch.PulsedSquare (6.2s)
+✔ [18462/18514] Built Pinch.CutBoxResponse (5.7s)
+✔ [18464/18514] Built Pinch.Continuum (4.8s)
+✔ [18466/18514] Built Pinch.Comparison (6.1s)
+✔ [18468/18514] Built Pinch.Increment (6.8s)
+✔ [18470/18514] Built Pinch.Propagation (6.9s)
+✔ [18472/18514] Built Pinch.Probes (6.2s)
+✔ [18474/18514] Built Pinch.HardScale (8.6s)
+✔ [18476/18514] Built Pinch.Sampling (10s)
+✔ [18478/18514] Built Pinch.SharpStatic (7.3s)
+✔ [18480/18514] Built Pinch.TimeFilters (7.0s)
+✔ [18482/18514] Built Pinch.MovingTest (5.1s)
+✔ [18484/18514] Built Pinch.HeatTransform (8.5s)
+✔ [18486/18514] Built Pinch.Thresholds (8.8s)
+✔ [18488/18514] Built Pinch.HeatRate (8.1s)
+✔ [18490/18514] Built Pinch.Ballistic (10s)
+✔ [18492/18514] Built Pinch.TimeSlope (4.9s)
+✔ [18494/18514] Built Pinch.EnergyWindows (7.5s)
+✔ [18496/18514] Built Pinch.TwoDilations (4.9s)
+✔ [18498/18514] Built Pinch.DensityCriterion (4.5s)
+✔ [18500/18514] Built Pinch.DyadTime (5.0s)
+✔ [18502/18514] Built Pinch.TimeMesh (5.8s)
+✔ [18504/18514] Built Pinch.Adjacent (4.8s)
+✔ [18506/18514] Built Pinch.Observables (4.8s)
+✔ [18508/18514] Built Pinch.FineGrid (4.0s)
+✔ [18510/18514] Built Pinch.GridRatios (5.2s)
+✔ [18512/18514] Built Solution (5.3s)
+Build completed successfully (18514 jobs).
+Completed Solution in 498.04 s
+--- Axioms.lean ---
+'Pinch.regular_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.optical_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.relative_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.band_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.weak_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.pulse_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.pulse_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.lower_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.strong_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.atomic_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.atomic_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.unbounded_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.pulse_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.thermodynamic_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.anticorrelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.first_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.inverse_square_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.inverse_square_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.spectral_rules' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.elastic_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.finite_momentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.density_pinch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.static_pinch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.probe_pinch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.cone_to_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.box_ward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.local_sum_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.bulk_sum_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.current_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.dynamic_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.coexistence_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.charge_concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.additive_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.bm4_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.zero_frequency_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.optical_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.ground_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.matrix_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.finite_propagation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.operator_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.lehmann_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.peierls_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.closed_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.master_pinch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.peierls_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.worldline_pinch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.uniform_mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.full_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.susceptibility_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.square_to_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.square_pinch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.realize_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.integrable_envelopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.square_concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.square_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.density_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.optical_laplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.optical_dilations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.single_ratio_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.square_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.momentum_no_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.density_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.moving_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.density_ratio_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.density_optical_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.density_ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.two_time_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.two_three_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.density_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.density_rate_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.adjacent_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.adjacent_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.dynamic_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.hard_window_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.hard_no_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.susceptibility_no_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.commutator_no_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.integrated_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.integrated_weight_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinch.sampled_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- .lake/verify-pv_iwdy9/Restated.lean ---
+'Restated.regular_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.optical_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.relative_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.band_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.weak_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.pulse_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.pulse_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.lower_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.strong_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.atomic_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.atomic_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.unbounded_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.pulse_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.thermodynamic_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.anticorrelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.first_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.inverse_square_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.inverse_square_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.spectral_rules' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.elastic_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.finite_momentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.density_pinch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.static_pinch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.probe_pinch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.cone_to_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.box_ward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.local_sum_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.bulk_sum_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.current_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.dynamic_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.coexistence_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.charge_concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.additive_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.bm4_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.zero_frequency_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.optical_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.ground_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.matrix_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.finite_propagation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.operator_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.lehmann_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.peierls_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.closed_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.master_pinch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.peierls_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.worldline_pinch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.uniform_mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.full_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.susceptibility_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.square_to_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.square_pinch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.realize_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.integrable_envelopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.square_concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.square_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.density_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.optical_laplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.optical_dilations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.single_ratio_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.square_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.momentum_no_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.density_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.moving_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.density_ratio_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.density_optical_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.density_ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.two_time_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.two_three_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.density_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.density_rate_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.adjacent_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.adjacent_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.dynamic_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.hard_window_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.hard_no_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.susceptibility_no_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.commutator_no_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.integrated_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.integrated_weight_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.sampled_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- scripts/Downstream.lean ---
+'_private.scripts.Downstream.0.DownstreamCheck.moving_window_from_two_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.scripts.Downstream.0.DownstreamCheck.fixed_mesh_two_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checked 82 public targets, 110 definition bodies and 82 independent restatements, and downstream client applications.
+Starting module, declaration and interface audit
+Checked module inventory for all 132 solution modules.
+Solution implementation details for 0 recursive definitions.
+Recorded dependencies for 60628 declarations, including external libraries.
+Solution checked 1881 entries (1873 distinct names), including 1578 theorem and 291 definition entries.
+Challenge model implementation details for 0 recursive definitions.
+Challenge model checked 117 entries (117 distinct names), including 7 theorem and 110 definition entries.
+82 independent statement placeholders, outside the solution.
+110 model declarations match, including their definition bodies.
+Verified types and dependencies for all 82 comparison targets.
+Local interface check only. No export or kernel replay.
+Completed module, declaration and interface audit in 167.28 s
+Package: 155 files, 993715 bytes. Lean: 136 files, maximum 996 lines.
+Challenge: 996 lines, 76815 bytes. 82 statement slots, none in proof files.
+Solution: 132 modules, all reachable from Solution.
+Lean SHA256   41d155aad59cb60197e07c8c8fad5f5caf18825636dc9de7bdac2bb5689c7298
+Inputs SHA256 068616893d08a44029400b9e92a0b6198449f52a0cb269bcd11925b4a727ff54
+All local Lean checks passed in 771.14 s.
+      771.30 real       440.26 user       341.87 sys
+          3061891072  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            38332135  page reclaims
+             1663578  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+              396252  voluntary context switches
+             7463831  involuntary context switches
+          2516937364  instructions retired
+          1050807023  cycles elapsed
+            16876024  peak memory footprint
+Ended 2026-12-24T19:20:46.483374Z (elapsed 771.30s, exit 0)

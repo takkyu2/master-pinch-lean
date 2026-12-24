@@ -1,0 +1,99 @@
++   0.89 s  Local external checker: con-ron --jobs=2 --verified
++   0.98 s  WARNING: Sandbox disabled, this run is not trustworthy.
++   3.96 s  Resolving dependencies
++   3.96 s  Building Challenge
++  25.07 s  ⚠ [18250/18252] Replayed Challenge
++  25.07 s  warning: Challenge.lean:428:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:431:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:434:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:439:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:442:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:446:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:450:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:454:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:460:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:465:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:468:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:473:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:478:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:483:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:490:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:499:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:503:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:508:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:512:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:518:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:523:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:532:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:535:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:543:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:550:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:559:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:568:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:572:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:579:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:587:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:596:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:602:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:609:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:618:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:626:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:635:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:640:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:647:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:654:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:658:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:668:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:673:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:676:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:682:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:695:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:707:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:725:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:737:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:746:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:754:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:765:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:773:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:778:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:798:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:805:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:812:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:826:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:844:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:850:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:854:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:859:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:867:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:873:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:880:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:885:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:891:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:895:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:900:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:905:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:912:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:918:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:921:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:927:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:933:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:939:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:944:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:949:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:957:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:967:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:975:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:981:8: declaration uses `sorry`
++  25.07 s  warning: Challenge.lean:986:8: declaration uses `sorry`
++  25.18 s  Build completed successfully (18252 jobs).
++ 120.10 s  Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Pinch.regular_weight, Pinch.optical_bands, Pinch.relative_bands, Pinch.band_limit, Pinch.weak_scaling, Pinch.pulse_response, Pinch.pulse_cutoff, Pinch.logarithmic, Pinch.lower_upper, Pinch.strong_log, Pinch.atomic_gaps, Pinch.atomic_limit, Pinch.unbounded_error, Pinch.pulse_variance, Pinch.thermodynamic_covariance, Pinch.anticorrelation, Pinch.first_moment, Pinch.inverse_square_tail, Pinch.inverse_square_limit, Pinch.spectral_rules, Pinch.commutator, Pinch.elastic_counterexample, Pinch.finite_momentum, Pinch.density_pinch, Pinch.static_pinch, Pinch.probe_pinch, Pinch.cone_to_disk, Pinch.box_ward, Pinch.local_sum_rule, Pinch.bulk_sum_rule, Pinch.current_representation, Pinch.dynamic_exponent, Pinch.coexistence_tails, Pinch.charge_concentration, Pinch.additive_plateau, Pinch.bm4_limits, Pinch.zero_frequency_atom, Pinch.optical_collapse, Pinch.ground_basis, Pinch.matrix_commutator, Pinch.finite_propagation, Pinch.operator_disk, Pinch.lehmann_transform, Pinch.peierls_response, Pinch.closed_system, Pinch.master_pinch, Pinch.peierls_paths, Pinch.worldline_pinch, Pinch.uniform_mixing, Pinch.full_circle, Pinch.susceptibility_scale, Pinch.square_to_closed, Pinch.square_pinch, Pinch.realize_response, Pinch.integrable_envelopes, Pinch.square_concentration, Pinch.square_paths, Pinch.density_sufficient, Pinch.optical_laplace, Pinch.optical_dilations, Pinch.single_ratio_counterexample, Pinch.square_upper, Pinch.momentum_no_log, Pinch.density_filter, Pinch.moving_weak, Pinch.density_ratio_bounds, Pinch.density_optical_comparison, Pinch.density_ratio_limit, Pinch.two_time_ratios, Pinch.two_three_criterion, Pinch.density_derivative, Pinch.density_rate_test, Pinch.adjacent_bounds, Pinch.adjacent_limit, Pinch.dynamic_band, Pinch.hard_window_limit, Pinch.hard_no_log, Pinch.susceptibility_no_log, Pinch.commutator_no_log, Pinch.integrated_weight, Pinch.integrated_weight_limit, Pinch.sampled_ratios, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
++ 120.10 s  Building Solution
++ 141.79 s  Build completed successfully (18514 jobs).
++ 306.79 s  Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Pinch.regular_weight, Pinch.optical_bands, Pinch.relative_bands, Pinch.band_limit, Pinch.weak_scaling, Pinch.pulse_response, Pinch.pulse_cutoff, Pinch.logarithmic, Pinch.lower_upper, Pinch.strong_log, Pinch.atomic_gaps, Pinch.atomic_limit, Pinch.unbounded_error, Pinch.pulse_variance, Pinch.thermodynamic_covariance, Pinch.anticorrelation, Pinch.first_moment, Pinch.inverse_square_tail, Pinch.inverse_square_limit, Pinch.spectral_rules, Pinch.commutator, Pinch.elastic_counterexample, Pinch.finite_momentum, Pinch.density_pinch, Pinch.static_pinch, Pinch.probe_pinch, Pinch.cone_to_disk, Pinch.box_ward, Pinch.local_sum_rule, Pinch.bulk_sum_rule, Pinch.current_representation, Pinch.dynamic_exponent, Pinch.coexistence_tails, Pinch.charge_concentration, Pinch.additive_plateau, Pinch.bm4_limits, Pinch.zero_frequency_atom, Pinch.optical_collapse, Pinch.ground_basis, Pinch.matrix_commutator, Pinch.finite_propagation, Pinch.operator_disk, Pinch.lehmann_transform, Pinch.peierls_response, Pinch.closed_system, Pinch.master_pinch, Pinch.peierls_paths, Pinch.worldline_pinch, Pinch.uniform_mixing, Pinch.full_circle, Pinch.susceptibility_scale, Pinch.square_to_closed, Pinch.square_pinch, Pinch.realize_response, Pinch.integrable_envelopes, Pinch.square_concentration, Pinch.square_paths, Pinch.density_sufficient, Pinch.optical_laplace, Pinch.optical_dilations, Pinch.single_ratio_counterexample, Pinch.square_upper, Pinch.momentum_no_log, Pinch.density_filter, Pinch.moving_weak, Pinch.density_ratio_bounds, Pinch.density_optical_comparison, Pinch.density_ratio_limit, Pinch.two_time_ratios, Pinch.two_three_criterion, Pinch.density_derivative, Pinch.density_rate_test, Pinch.adjacent_bounds, Pinch.adjacent_limit, Pinch.dynamic_band, Pinch.hard_window_limit, Pinch.hard_no_log, Pinch.susceptibility_no_log, Pinch.commutator_no_log, Pinch.integrated_weight, Pinch.integrated_weight_limit, Pinch.sampled_ratios, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
++ 306.79 s  Running con-ron kernel on solution
++ 307.98 s  con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
++ 347.42 s  con-ron: accepted 58653 declarations (--verified)
++ 347.75 s  con-ron kernel accepts the solution
++ 347.75 s  Running Lean default kernel on solution
++ 403.25 s  Lean default kernel accepts the solution
++ 403.25 s  Your solution is okay!

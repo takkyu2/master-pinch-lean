@@ -1,0 +1,1211 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Exact Zero-Temperature Constraints and Density-Only Transport Criteria for Two-Dimensional U(1) Bose Metals",
+    "description": "We prove zero-temperature necessary conditions along one longitudinal axis for a dissipative low-frequency optical response in two-dimensional U(1) lattice models, together with imaginary-time density-only transport criteria and positive-worldline covariance constraints. Let λ (denoted μ in Lean) be a positive regular optical measure supported on (0, ∞) with λ((0, 1]) < ∞ and ∫_{[1, ∞)} E⁻¹ dλ(E) < ∞, let D ≥ 0 be a Drude coefficient (corresponding to a two-sided zero-frequency atom π D δ_0), define the zero-momentum Matsubara response F_ν(0) = D + (2/π) ∫ ν²/(E² + ν²) dλ(E) (ν > 0), and define the continuous imaginary-time rectangular Peierls pulse functional W(τ) = D τ + (2/π) ∫ (1 - e^{-E τ})/E dλ(E) (τ ≥ 0). Two-sided positive infrared bounds on F_ν(0)/ν as ν ↓ 0 (predicate BM4, with endpoints σ_- = liminf_{ν↓0} F_ν(0)/ν and σ_+ = limsup_{ν↓0} F_ν(0)/ν) are proved equivalent to D = 0 together with two-sided positive bounds on M(x)/x = λ((0, x])/x as x ↓ 0, and at D = 0 equivalent to two-sided positive bounds on some fixed relative band (a r, b r] (0 < a < b). Under BM4, W(τ)/log τ has all limit points in [2σ_-/π, 2σ_+/π]. At D = 0, convergence F_ν(0)/ν → σ (for any real σ, including σ = 0) is equivalent to fixed-band convergence λ((a r, b r])/((b - a) r) → σ for any fixed 0 ≤ a < b, to weak scaling r⁻¹ ∫ g(E/r) dλ(E) → σ ∫_0^∞ g(u) du for every continuous compactly supported g : ℝ → ℝ, and to rescaled Laplace convergence t ∫ e^{-t E} dλ(E) → σ, yielding W(τ)/log τ → 2σ/π; explicit atomic and slowly varying counterexamples separate BM4, slope convergence, absolute continuity with respect to Lebesgue measure, and bounded additive log remainders. For sequences of finite-range charge-conserving Hamiltonians on two-dimensional square tensor products (SquareLimit) under specified weak thermodynamic limits of the contact term K, longitudinal current spectrum j (with positive-energy restriction j_+ = j|_{(0, ∞)}), and grid-rounded density spectra S_p (restricted to (0, ∞) after the volume limit, with total inelastic weight S(p) = S_p((0, ∞))), we derive finite-volume Ward identities, finite-speed operator propagation, analytic continuation on a momentum disk, and logarithm-free real-momentum control from tapered short-time windows. Under two-sided infrared bounds on (K - χ_j(iν))/ν (with χ_j(iν) = 2 ∫ E/(ν² + E²) dj(E)), these imply liminf_{p↓0} S(p)/(p² log(1/p)) ≥ σ_-/π in EReal, and under an infrared upper bound alone (UpperAt) they force D = 0, dλ = π dj_+/E, concentration of the extended static susceptibility below B p^{3/2} to any prescribed tolerance ε > 0 (for some B > 0, even when total static response is infinite), and projected commutator lower bounds X_B + M_B/ν² ≥ d/(ν + p) (for some d > 0) for any probe B with finite static susceptibility X_B and positive-energy commutator overlap at least c p (c > 0), with elastic-sector subtraction shown necessary. In the abstract LocalDisk and BM4 framework (supplied by SquareLimit), two-path scaling forces the dynamic exponent z = 2. Separately, for r × r subsquares of side r → ∞ inside square-torus models (d ≥ 1) with isolated-box pressure limits -P(t) and subarea ground-energy excess o(r²), box-charge deviations outside (P_-'(0) - δ, P_+'(0) + δ) satisfy cubic exponential upper tails 2 exp(-c r³) (for some c > 0); and penalizing finite families of exact Hermitian constraints summing to a centered charge opens a neutral ground-space plateau. In the long-wave regime t p(t) → 0 (p(t) > 0 eventually), letting C(p, t) = ∫ e^{-t E} dS_p(E), the fixed-momentum density differences A_α(t) = π[C(p(t), t) - C(p(t), α t)]/(p(t)² log α) (α > 1) characterize BM4 in both directions from density data alone; two multiplicatively independent time dilations (such as α = 2 and α = 3), an energy-weighted rate sample, or consecutive samples on a uniform time mesh determine both the existence and value of the continuous Matsubara slope σ (while a dyadic atomic optical measure proves that α = 2 alone does not suffice), and the same criteria extend to any strictly increasing unbounded observation grid T_n with T_{n+1}/T_n → 1 and T_n p_n → 0 (p_n > 0 eventually). Under slope convergence to σ, moving energy windows obey S_{p(t)}((u/t, v/t])/p(t)² → (σ/π) log(v/u) (0 < u < v) and (2/(t p(t)²)) ∫_{[u/t, ∞)} E⁻¹ dS_{p(t)}(E) → 2σ/(π u) (u > 0). Finally, for positive stationary Peierls-resolved path laws (PathBox or PulsedSquare), disjoint block covariances c_k at fixed block length Δ > 0 and lag k ≥ 1 are nonpositive, and under two-sided infrared bounds (forcing D = 0) satisfy -c_k ≍ k⁻² for all k ≥ 1 with divergent absolute first moment ∑_{k≥1} k|c_k| = ∞ (excluding finite-state uniform L² Markov edge-increment laws) and limit k² c_k → -σ/π whenever the slope converges. All 82 comparison targets in the Pinch namespace are proved from first principles in Lean 4.36.0 using only Lean's three standard axioms and are verified locally by both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      "Kou Misaki"
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Exact Zero-Temperature Constraints and Density-Only Transport Criteria for Two-Dimensional U(1) Bose Metals",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained proof of zero-temperature optical, imaginary-time, finite-momentum spatial, density-measurement, and positive-worldline necessary conditions for a dissipative low-frequency response along a longitudinal axis in two-dimensional U(1) lattice systems. The optical scaling equivalences approximate continuous tests in a compactified energy variable by polynomials without measure compactness; the locality estimates combine direct finite-generator propagation with half-disk barriers and tapered short-time windows whose relative errors sum across cutoffs without logarithmic losses; the density-only reverse implications propagate upper bounds from moving paths to the zero-momentum optical axis and characterize the continuous Matsubara slope via incommensurable time dilations, energy-weighted rates, and discrete observation grids; the box-charge tail bounds tilt exact ground states against isolated-box pressures; and the worldline theorems relate Peierls characteristic curvatures to block covariances and rule out uniform Markov mixing. The complete mathematical roadmap is documented in docs/Proof.md."
+    },
+    {
+      "title": "Lieb-Robinson bounds, the spectral flow, and stability of the spectral gap for lattice fermion systems",
+      "authors": [
+        "Bruno Nachtergaele",
+        "Robert Sims",
+        "Amanda Young"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://arxiv.org/abs/1705.08553v3",
+      "location": "Contemporary Mathematics 717, 93–115 (2018); arXiv:1705.08553v3, p. 5, Theorem 3.1(i), Eq. (3.9)",
+      "note": "Background reference for Lieb–Robinson propagation bounds on lattice systems. In this formalization, finite-speed commutator bounds are proved directly for bounded skew-adjoint generators in a C*-algebra using a distance-weighted maximum and Grönwall's inequality; no theorem on CAR fermion algebras is assumed."
+    },
+    {
+      "title": "Physical insights from imaginary-time density–density correlation functions",
+      "authors": [
+        "Tobias Dornheim",
+        "Zhandos Moldabekov",
+        "Panagiotis Tolias",
+        "Maximilian Böhme",
+        "Jan Vorberger"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://arxiv.org/abs/2209.02254v2",
+      "location": "arXiv:2209.02254v2, Eq. (3)",
+      "note": "Physical background relating imaginary-time density–density correlators to Laplace transforms of the dynamical structure factor and analyzing imaginary-time data directly without analytic continuation. Here the ground-state inelastic measure is supported on strictly positive energies; no result from this paper is assumed."
+    },
+    {
+      "title": "Quantum weight: A fundamental property of quantum many-body systems",
+      "authors": [
+        "Yugo Onishi",
+        "Liang Fu"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevResearch.7.023158",
+      "location": "Physical Review Research 7, 023158 (2025); arXiv:2406.06783v3, Section III, Eqs. (7)–(9)",
+      "note": "Physical background connecting the long-wavelength static structure factor to inverse-frequency moments of optical conductivity for short-range interactions via charge continuity. Here we establish moving-window laws and uniform high-energy bounds without assuming convergence of the full inverse-frequency moment; no result from this paper is assumed."
+    },
+    {
+      "title": "Finite-size effects in transport data from Quantum Monte Carlo simulations",
+      "authors": [
+        "Rubem Mondaini",
+        "K. Bouadim",
+        "Thereza Paiva",
+        "Raimundo R. dos Santos"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.85.125127",
+      "location": "Physical Review B 85, 125127 (2012); arXiv:1107.0230v3, Eqs. (8)–(10)",
+      "note": "Physical background analyzing finite-temperature imaginary-time current-correlator proxies for DC conductivity. Here all transport criteria concern exact zero-temperature Matsubara limits rather than finite-temperature midpoint estimators; no result from this paper is assumed."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/cubic-bose-hubbard-bec-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization sharing the Lean 4.36.0 and Mathlib v4.36.0 toolchain pins, standalone Challenge/Solution separation, and local verification workflow (scripts/check.py, scripts/verify.sh, scripts/compare.sh, scripts/Interface.lean). All mathematical proofs in Pinch/ are independent."
+    },
+    {
+      "id": "https://github.com/takkyu2/mott-cycles-3d-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization (Zenodo Concept DOI https://doi.org/10.5281/zenodo.25577104) whose local Lake interface diagnostic (scripts/Interface.lean) and dual-kernel audit reporting layout informed this repository. All mathematical results are independent."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.stat-mech"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0. The agent designed and implemented the formal proofs, verification scripts, and documentation.",
+        "prompting_notes": "The author supplied the physical definitions, target necessary conditions and density-only transport criteria, analytical proof ingredients, and verification constraints (zero sorryAx in proofs, standard three axioms only, and dual-kernel comparison via Lean and con-ron)."
+      }
+    ]
+  },
+  "status": {
+    "scope": "All 82 comparison targets listed in comparator.json (in Solution.lean) and their complete 132-module proof closure (Solution.lean and 131 modules under Pinch/) are proved, with no proof module importing Challenge.lean. Each of the 82 independent theorem declarations in Challenge.lean contains one intentional sorry placeholder; these 82 placeholders are excluded from the proof sorry counts. Two auxiliary downstream applications in scripts/Downstream.lean are checked locally outside comparator.json.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "Pinch.regular_weight",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.optical_bands",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.relative_bands",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.band_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.weak_scaling",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.pulse_response",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.pulse_cutoff",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.logarithmic",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.lower_upper",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.strong_log",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.atomic_gaps",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.atomic_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.unbounded_error",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.pulse_variance",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.thermodynamic_covariance",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.anticorrelation",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.first_moment",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.inverse_square_tail",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.inverse_square_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.spectral_rules",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.commutator",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.elastic_counterexample",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.finite_momentum",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.density_pinch",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.static_pinch",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.probe_pinch",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.cone_to_disk",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.box_ward",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.local_sum_rule",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.bulk_sum_rule",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.current_representation",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.dynamic_exponent",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.coexistence_tails",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.charge_concentration",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.additive_plateau",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.bm4_limits",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.zero_frequency_atom",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.optical_collapse",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.ground_basis",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.matrix_commutator",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.finite_propagation",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.operator_disk",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.lehmann_transform",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.peierls_response",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.closed_system",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.master_pinch",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.peierls_paths",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.worldline_pinch",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.uniform_mixing",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.full_circle",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.susceptibility_scale",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.square_to_closed",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.square_pinch",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.realize_response",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.integrable_envelopes",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.square_concentration",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.square_paths",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.density_sufficient",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.optical_laplace",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.optical_dilations",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.single_ratio_counterexample",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.square_upper",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.momentum_no_log",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.density_filter",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.moving_weak",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.density_ratio_bounds",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.density_optical_comparison",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.density_ratio_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.two_time_ratios",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.two_three_criterion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.density_derivative",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.density_rate_test",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.adjacent_bounds",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.adjacent_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.dynamic_band",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.hard_window_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.hard_no_log",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.susceptibility_no_log",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.commutator_no_log",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.integrated_weight",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.integrated_weight_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Pinch.sampled_ratios",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "In the finite square torus model (Cell L), the natural parameter L encodes side length L + 1 and volume (L + 1)², with lattice spacing, charge unit, and ℏ set to 1 and energies measured in a fixed microscopic unit. Density and current spectral measures are symmetrized across ±p and normalized per volume, and momentum limits approach zero through strictly positive p (with an even extension at negative arguments). Zero temperature is taken in each finite box before taking the volume limit of the contact term, current spectrum, and grid-rounded density spectra (weakly against bounded continuous functions including zero energy), and only afterwards restricting to strictly positive energies and taking infrared limits. Positive path-integral variances and covariances require the separate Peierls characteristic-function hypotheses (PathBox or PulsedSquare) and fixed-block-count volume limits before large-time or large-lag limits; arbitrary optical measures require no path law. The mixing exclusion (uniform_mixing) models finite-state stationary Markov edge-increment chains (MixingEdges with Fintype state space). The box-charge concentration theorem (square_concentration) assumes a nonempty local Hilbert space (d ≥ 1) and isolated-square ground-energy limits to -P(t) at fixed small fields t, permitting a subarea ground-energy excess G = o(r²); the functional deviation sums the Born weight of configurations whose subsquare charge density lies outside the open interval (l - δ, u + δ), including the endpoints l - δ and u + δ. Totalized Lean real division (0/0 = 0) appears in definitions such as mass μ r / r, ward, and densityRatio, but every theorem evaluates these expressions only on strictly positive denominators (for example along 𝓝[>] 0, with p ≠ 0, LongWave p, 1 < a, 0 < Δ, or r → ∞; and harmonic L 1 = 2π/(L + 1) > 0 for all L : ℕ). The single-dilation counterexample (single_ratio_counterexample) constructs a countably atomic optical probability measure without asserting a realization by a local lattice Hamiltonian. All theorems establish necessary conditions along one longitudinal axis; no existence claim for a metallic phase, pointwise real-frequency DC conductivity limit, or thermodynamic compressibility identification is made."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified locally on macOS via scripts/verify.sh (a single clean build of Challenge plus Solution and its 131 imported Pinch/ modules—133 modules total—with full declaration, axiom, 82-theorem independent restatement, downstream client, and interface audits), scripts/compare.sh (Lake Comparator with both Lean's default kernel and con-ron --jobs=2 --verified), and PalomarSubmission static validation. These checks constitute a local self-assessment and do not constitute independent peer review. See docs/Verification.md for the protocol and measured records."
+  },
+  "alignment": {
+    "targets": [
+      "Pinch.regular_weight",
+      "Pinch.optical_bands",
+      "Pinch.relative_bands",
+      "Pinch.band_limit",
+      "Pinch.weak_scaling",
+      "Pinch.pulse_response",
+      "Pinch.pulse_cutoff",
+      "Pinch.logarithmic",
+      "Pinch.lower_upper",
+      "Pinch.strong_log",
+      "Pinch.atomic_gaps",
+      "Pinch.atomic_limit",
+      "Pinch.unbounded_error",
+      "Pinch.pulse_variance",
+      "Pinch.thermodynamic_covariance",
+      "Pinch.anticorrelation",
+      "Pinch.first_moment",
+      "Pinch.inverse_square_tail",
+      "Pinch.inverse_square_limit",
+      "Pinch.spectral_rules",
+      "Pinch.commutator",
+      "Pinch.elastic_counterexample",
+      "Pinch.finite_momentum",
+      "Pinch.density_pinch",
+      "Pinch.static_pinch",
+      "Pinch.probe_pinch",
+      "Pinch.cone_to_disk",
+      "Pinch.box_ward",
+      "Pinch.local_sum_rule",
+      "Pinch.bulk_sum_rule",
+      "Pinch.current_representation",
+      "Pinch.dynamic_exponent",
+      "Pinch.coexistence_tails",
+      "Pinch.charge_concentration",
+      "Pinch.additive_plateau",
+      "Pinch.bm4_limits",
+      "Pinch.zero_frequency_atom",
+      "Pinch.optical_collapse",
+      "Pinch.ground_basis",
+      "Pinch.matrix_commutator",
+      "Pinch.finite_propagation",
+      "Pinch.operator_disk",
+      "Pinch.lehmann_transform",
+      "Pinch.peierls_response",
+      "Pinch.closed_system",
+      "Pinch.master_pinch",
+      "Pinch.peierls_paths",
+      "Pinch.worldline_pinch",
+      "Pinch.uniform_mixing",
+      "Pinch.full_circle",
+      "Pinch.susceptibility_scale",
+      "Pinch.square_to_closed",
+      "Pinch.square_pinch",
+      "Pinch.realize_response",
+      "Pinch.integrable_envelopes",
+      "Pinch.square_concentration",
+      "Pinch.square_paths",
+      "Pinch.density_sufficient",
+      "Pinch.optical_laplace",
+      "Pinch.optical_dilations",
+      "Pinch.single_ratio_counterexample",
+      "Pinch.square_upper",
+      "Pinch.momentum_no_log",
+      "Pinch.density_filter",
+      "Pinch.moving_weak",
+      "Pinch.density_ratio_bounds",
+      "Pinch.density_optical_comparison",
+      "Pinch.density_ratio_limit",
+      "Pinch.two_time_ratios",
+      "Pinch.two_three_criterion",
+      "Pinch.density_derivative",
+      "Pinch.density_rate_test",
+      "Pinch.adjacent_bounds",
+      "Pinch.adjacent_limit",
+      "Pinch.dynamic_band",
+      "Pinch.hard_window_limit",
+      "Pinch.hard_no_log",
+      "Pinch.susceptibility_no_log",
+      "Pinch.commutator_no_log",
+      "Pinch.integrated_weight",
+      "Pinch.integrated_weight_limit",
+      "Pinch.sampled_ratios"
+    ]
+  }
+}
