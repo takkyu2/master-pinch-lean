@@ -9,7 +9,7 @@ The public entry points are [`Challenge.lean`](../Challenge.lean) and
 under [`Pinch/`](../Pinch/) in topological order so that every module's direct
 dependencies appear before it. Together they total 14,104 physical
 lines, and all 131 modules are reachable from [`Solution.lean`](../Solution.lean)
-to prove the 82 comparison targets. Auxiliary verification drivers reside in
+to prove the 81 comparison targets. Auxiliary verification drivers reside in
 [`Axioms.lean`](../Axioms.lean), [`scripts/Interface.lean`](../scripts/Interface.lean),
 and [`scripts/Downstream.lean`](../scripts/Downstream.lean).
 
@@ -18,7 +18,7 @@ and [`scripts/Downstream.lean`](../scripts/Downstream.lean).
 | # | Module | Lines | Direct `Pinch` dependencies | Mathematical role |
 | ---: | --- | ---: | --- | --- |
 | 1 | [Barrier](../Pinch/Barrier.lean) | 140 | *(Mathlib only)* | Exponential half-disk barrier converting real-axis bounds to complex momentum bounds and quadratic variation |
-| 2 | [Defs](../Pinch/Defs.lean) | 419 | *(Mathlib only)* | Standalone copy of all 110 public model, observable, and predicate definitions in the Pinch namespace |
+| 2 | [Defs](../Pinch/Defs.lean) | 415 | *(Mathlib only)* | Standalone copy of all 109 public model, observable, and predicate definitions in the Pinch namespace |
 | 3 | [UnitForms](../Pinch/UnitForms.lean) | 170 | *(Mathlib only)* | Bounded real linear functionals on the unit interval and polynomial-approximation convergence |
 | 4 | [Basic](../Pinch/Basic.lean) | 140 | [Defs](../Pinch/Defs.lean) | Kubo slope kernel J(r), cumulative optical mass bounds, and ultraviolet integrability |
 | 5 | [Compactness](../Pinch/Compactness.lean) | 81 | [Defs](../Pinch/Defs.lean) | Schwarz-family equicontinuity and passage to an even analytic disk limit along varying grid points |
@@ -92,7 +92,7 @@ and [`scripts/Downstream.lean`](../scripts/Downstream.lean).
 | 73 | [Pressure](../Pinch/Pressure.lean) | 106 | [Chernoff](../Pinch/Chernoff.lean) | Box-charge deviation bounds from one-sided pressure derivatives (coexistence_tails, charge_concentration) |
 | 74 | [CutBox](../Pinch/CutBox.lean) | 59 | [Pressure](../Pinch/Pressure.lean) | Separating interior and exterior trial energies across a boundary cut |
 | 75 | [Smooth](../Pinch/Smooth.lean) | 136 | [CutBox](../Pinch/CutBox.lean) | Smooth linear layer ramps bridging Layers and SeparatedBoxes to cubic exponential tails |
-| 76 | [Penalty](../Pinch/Penalty.lean) | 135 | [Smooth](../Pinch/Smooth.lean) | Hermitian functional-calculus bounds proving the neutral real quadratic-form plateau (additive_plateau) |
+| 76 | [Penalty](../Pinch/Penalty.lean) | 139 | [Smooth](../Pinch/Smooth.lean) | Hermitian spectral-representation and quadratic-form linearity helpers used by EnergyFloor and MatrixProbe (plus internal plateau lemma) |
 | 77 | [EnergyFloor](../Pinch/EnergyFloor.lean) | 90 | [Penalty](../Pinch/Penalty.lean) | Rayleigh-quotient energy minimization and normalized ground-state extraction |
 | 78 | [MatrixProbe](../Pinch/MatrixProbe.lean) | 73 | [Penalty](../Pinch/Penalty.lean) | Existence of Eigenbox and finite-volume elastic-subtracted commutator bound (matrix_commutator) |
 | 79 | [Lehmann](../Pinch/Lehmann.lean) | 89 | [MatrixProbe](../Pinch/MatrixProbe.lean), [Evolution](../Pinch/Evolution.lean) | Time-dependent matrix expectations in an energy eigenbasis for retarded commutators |

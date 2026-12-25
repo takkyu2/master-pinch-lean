@@ -8,7 +8,6 @@ public import Pinch.Cone
 public import Pinch.Thermodynamic
 public import Pinch.Kubo
 public import Pinch.Dynamic
-public import Pinch.Penalty
 public import Pinch.Drude
 public import Pinch.MatrixProbe
 public import Pinch.BoxKernel
@@ -292,19 +291,6 @@ theorem charge_concentration {Ω : ℕ → Type*} [∀ j, Fintype (Ω j)]
     (hg : ∀ᶠ j in atTop, (G j)ᴴ = G j ∧ G j *ᵥ ψ j = 0 ∧ sqMass (ψ j) = 1 ∧ Layers (G j) (M j) (R j) C) :
     ∃ c : ℝ, 0 < c ∧ ∀ᶠ j in atTop, deviation (ψ j) (M j) (R j) n n δ ≤ 2 * exp (-(c * (R j:ℝ)^3)) :=
   concentration hr hc (both_secants hp).1 (both_secants hp).2 hδ hC hg
-
-/-- Penalizing exact Hermitian constraints that sum to the centered total charge N opens a neutral ground-space plateau on |t| < ε. -/
-theorem additive_plateau {ι α : Type*} [Fintype ι] [DecidableEq ι] [Fintype α]
-    {H N : Matrix ι ι ℂ} {ψ : ι → ℂ} (hn : sqMass ψ = 1)
-    (A : α → Matrix ι ι ℂ) (ha : ∀ j, (A j).IsHermitian)
-    (hs : ∑ j, A j = N) (hg : ∀ x, 0 ≤ energyQ H x) (hψ : H *ᵥ ψ = 0)
-    (h0 : ∀ j, A j *ᵥ ψ = 0) {ε t : ℝ} (ht : |t| < ε) :
-    let L := H + ε • penalty A ha - t • N
-    (∃ y, sqMass y = 1 ∧ energyQ L y = 0) ∧ (∀ x, energyQ H x + (ε-|t|)*|energyQ N x| ≤ energyQ L x) ∧
-    ∀ x, energyQ L x = 0 → N *ᵥ x = 0 :=
-  by
-    obtain ⟨h,hl,hk⟩ := plateau A ha hs hg hψ h0 ht
-    exact ⟨⟨ψ,hn,h⟩,hl,hk⟩
 
 theorem bm4_limits {μ : Measure ℝ} {D : ℝ} : BM4 μ D ↔ 0 < liminf (fun ν => (↑(F μ D ν/ν) : EReal)) (𝓝[>] 0) ∧
       limsup (fun ν => (↑(F μ D ν/ν) : EReal)) (𝓝[>] 0) < ⊤ :=

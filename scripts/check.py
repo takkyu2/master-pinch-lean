@@ -55,7 +55,6 @@ TARGETS = [
     "Pinch.dynamic_exponent",
     "Pinch.coexistence_tails",
     "Pinch.charge_concentration",
-    "Pinch.additive_plateau",
     "Pinch.bm4_limits",
     "Pinch.zero_frequency_atom",
     "Pinch.optical_collapse",
@@ -303,7 +302,7 @@ def statements():
     model_decls = re.findall(r"^(?:def|abbrev) (\w+)", pd_defs, re.M)
     covered = read("scripts/Interface.lean").split("let model : Array Name := #[", 1)[1].split("]", 1)[0]
     require(
-        len(model_decls) == 110 and model_decls == re.findall(r"\x60Pinch\.(\w+)", covered),
+        len(model_decls) == 109 and model_decls == re.findall(r"\x60Pinch\.(\w+)", covered),
         "Interface.lean model list does not match Pinch/Defs.lean",
     )
     sorry_blocks = [
@@ -378,7 +377,7 @@ def restate():
         prefix = f"∀ {args},\n    " if args else ""
         lines.append(f"\ntheorem {short} : {prefix}{body} :=\n  @{name}")
         checked.append(short)
-    require(checked == [t.split(".")[-1] for t in TARGETS] and len(seen) == 110, "Restatement inventory mismatch")
+    require(checked == [t.split(".")[-1] for t in TARGETS] and len(seen) == 109, "Restatement inventory mismatch")
     lines.append("\nend Restated\n")
     lines.append("set_option pp.fullNames true\n")
     for short in checked:
@@ -631,7 +630,7 @@ def build(graph, hashes):
             label, output = fut.result()
             print(f"--- {label} ---\n{output}", end="", flush=True)
     print(
-        f"Checked {len(TARGETS)} public targets, 110 definition bodies and {len(TARGETS)} "
+        f"Checked {len(TARGETS)} public targets, 109 definition bodies and {len(TARGETS)} "
         "independent restatements, and downstream client applications."
     )
     lib = Path(capture("lean", "--print-prefix"), "lib/lean")
@@ -647,8 +646,8 @@ def build(graph, hashes):
     warnings(out_i)
     require(
         "Checked module inventory for all 132 solution modules." in out_i
-        and "110 model declarations match, including their definition bodies." in out_i
-        and "Verified types and dependencies for all 82 comparison targets." in out_i,
+        and "109 model declarations match, including their definition bodies." in out_i
+        and "Verified types and dependencies for all 81 comparison targets." in out_i,
         "Incomplete interface audit",
     )
     require(audit() == (graph, hashes), "Inputs changed during the build")

@@ -88,6 +88,10 @@ lemma energy_sub (A B : Matrix ι ι ℂ) (x : ι → ℂ) :
 
 variable [Fintype α]
 
+/-- Sum of the functional-calculus absolute values |A_j| of a family of Hermitian matrices. -/
+def penalty (A : α → Matrix ι ι ℂ) (ha : ∀ j, (A j).IsHermitian) :=
+  ∑ j, (ha j).cfc (fun x : ℝ => |x|)
+
 lemma penalty_le (A : α → Matrix ι ι ℂ) (ha : ∀ j, (A j).IsHermitian) (x : ι → ℂ) :
     |energyQ (∑ j, A j) x| ≤ energyQ (penalty A ha) x := by
   rw [energy_sum,penalty,energy_sum]

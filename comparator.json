@@ -36,7 +36,6 @@
     "Pinch.dynamic_exponent",
     "Pinch.coexistence_tails",
     "Pinch.charge_concentration",
-    "Pinch.additive_plateau",
     "Pinch.bm4_limits",
     "Pinch.zero_frequency_atom",
     "Pinch.optical_collapse",

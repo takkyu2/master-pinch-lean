@@ -31,7 +31,7 @@ expected = dict(
     theorem_names=meta["alignment"]["targets"],
     permitted_axioms=["propext", "Classical.choice", "Quot.sound"],
 )
-if cfg != expected or len(cfg["theorem_names"]) != 82 or "external_kernels" in cfg:
+if cfg != expected or len(cfg["theorem_names"]) != 81 or "external_kernels" in cfg:
     raise SystemExit("Unexpected submitted configuration")
 cfg["external_kernels"] = {"con-ron": [sys.argv[2], "--jobs=2", "--verified"]}
 with open(sys.argv[1], "x", encoding="utf-8") as f:

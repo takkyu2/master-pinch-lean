@@ -5,7 +5,7 @@
 [Verification](Verification.md) · [Downstream checks](../scripts/Downstream.lean)
 
 This document gives a self-contained mathematical roadmap of the formal proof
-of all 82 public theorems in [`Solution.lean`](../Solution.lean) (independently
+of all 81 public theorems in [`Solution.lean`](../Solution.lean) (independently
 specified in [`Challenge.lean`](../Challenge.lean) and compared via
 [`comparator.json`](../comparator.json)). Every stage links directly to the
 corresponding Lean 4.36.0 modules under [`Pinch/`](../Pinch/).
@@ -19,7 +19,7 @@ corresponding Lean 4.36.0 modules under [`Pinch/`](../Pinch/).
 | 3 | Finite-volume Ward identities, propagation, and analytic disk | [`Ward`](../Pinch/Ward.lean), [`Commutator`](../Pinch/Commutator.lean), [`Range`](../Pinch/Range.lean), [`Peierls`](../Pinch/Peierls.lean), [`Cone`](../Pinch/Cone.lean), [`Compactness`](../Pinch/Compactness.lean), [`Closed`](../Pinch/Closed.lean), [`SquareLimit`](../Pinch/SquareLimit.lean) |
 | 4 | Half-disk barriers, spatial response, and projected commutators | [`Barrier`](../Pinch/Barrier.lean), [`Bootstrap`](../Pinch/Bootstrap.lean), [`Structure`](../Pinch/Structure.lean), [`Static`](../Pinch/Static.lean), [`Dynamic`](../Pinch/Dynamic.lean), [`Probe`](../Pinch/Probe.lean), [`Exclusion`](../Pinch/Exclusion.lean), [`MatrixProbe`](../Pinch/MatrixProbe.lean) |
 | 5 | Tapered windows, logarithm-free bounds, and density-only criteria | [`Taper`](../Pinch/Taper.lean), [`WeightedBarrier`](../Pinch/WeightedBarrier.lean), [`Increment`](../Pinch/Increment.lean), [`Propagation`](../Pinch/Propagation.lean), [`Sampling`](../Pinch/Sampling.lean), [`MovingTest`](../Pinch/MovingTest.lean), [`TwoDilations`](../Pinch/TwoDilations.lean), [`HeatTransform`](../Pinch/HeatTransform.lean), [`Adjacent`](../Pinch/Adjacent.lean), [`GridRatios`](../Pinch/GridRatios.lean), [`EnergyWindows`](../Pinch/EnergyWindows.lean), [`Ballistic`](../Pinch/Ballistic.lean) |
-| 6 | Box-charge concentration tails and additive constraints | [`Tilt`](../Pinch/Tilt.lean), [`Chernoff`](../Pinch/Chernoff.lean), [`Pressure`](../Pinch/Pressure.lean), [`Smooth`](../Pinch/Smooth.lean), [`GroundCut`](../Pinch/GroundCut.lean), [`Penalty`](../Pinch/Penalty.lean) |
+| 6 | Box-charge concentration tails | [`Tilt`](../Pinch/Tilt.lean), [`Chernoff`](../Pinch/Chernoff.lean), [`Pressure`](../Pinch/Pressure.lean), [`Smooth`](../Pinch/Smooth.lean), [`GroundCut`](../Pinch/GroundCut.lean) |
 | 7 | Positive Peierls path laws, block covariances, and mixing exclusions | [`Worldline`](../Pinch/Worldline.lean), [`Tail`](../Pinch/Tail.lean), [`Sum`](../Pinch/Sum.lean), [`Duhamel`](../Pinch/Duhamel.lean), [`Passivity`](../Pinch/Passivity.lean), [`PathBox`](../Pinch/PathBox.lean), [`NoElastic`](../Pinch/NoElastic.lean), [`PulsedSquare`](../Pinch/PulsedSquare.lean), [`Markov`](../Pinch/Markov.lean), [`Winding`](../Pinch/Winding.lean), [`Process`](../Pinch/Process.lean) |
 
 ---
@@ -550,17 +550,6 @@ For concrete square-torus `CellTerms`,
 [`Pinch/GroundCut.lean`](../Pinch/GroundCut.lean) verify the `Layers` and
 `SeparatedBoxes` hypotheses, retaining periodic seams and allowing a subarea
 ground-energy excess $G = o(r^2)$, to prove `square_concentration`.
-
-Separately, [`Pinch/Penalty.lean`](../Pinch/Penalty.lean) uses the continuous
-functional calculus for Hermitian matrices ($\lvert A_j \rvert \ge \pm A_j$) to
-prove that for any finite matrix $H$ with nonnegative real quadratic form
-$\mathrm{Re}\langle x, H x \rangle \ge 0$ and unit zero eigenvector $\psi$
-($H \psi = 0$), adding $\varepsilon \sum_j \lvert A_j \rvert - t N$ for
-Hermitian constraints $A_j$ satisfying $\sum_j A_j = N$ and $A_j \psi = 0$
-produces a neutral plateau for the real quadratic form
-$\mathrm{Re}\langle x, L x \rangle$ across $\lvert t \rvert < \varepsilon$
-(`additive_plateau`), yielding a spectral ground-space plateau when $H$ is
-Hermitian.
 
 ---
 

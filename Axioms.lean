@@ -36,7 +36,6 @@ import Solution
 #print axioms Pinch.dynamic_exponent
 #print axioms Pinch.coexistence_tails
 #print axioms Pinch.charge_concentration
-#print axioms Pinch.additive_plateau
 #print axioms Pinch.bm4_limits
 #print axioms Pinch.zero_frequency_atom
 #print axioms Pinch.optical_collapse

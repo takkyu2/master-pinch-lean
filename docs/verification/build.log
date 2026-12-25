@@ -1,238 +1,238 @@
-Started 2026-12-24T19:07:55.175793Z
-Package: 155 files, 993715 bytes. Lean: 136 files, maximum 996 lines.
-Challenge: 996 lines, 76815 bytes. 82 statement slots, none in proof files.
+Started 2026-12-25T16:40:48.950507Z
+Package: 157 files, 1045550 bytes. Lean: 136 files, maximum 982 lines.
+Challenge: 982 lines, 75809 bytes. 81 statement slots, none in proof files.
 Solution: 132 modules, all reachable from Solution.
-Lean SHA256   41d155aad59cb60197e07c8c8fad5f5caf18825636dc9de7bdac2bb5689c7298
-Inputs SHA256 068616893d08a44029400b9e92a0b6198449f52a0cb269bcd11925b4a727ff54
+Lean SHA256   a64be7446b161a5048e38a0ebeba856dfe9de09f36d796d0e0f17f2ac0f231f2
+Inputs SHA256 da4d19da085bdb469bc8be14414deed4f16c351e26daf816c8376ed8347d7814
 Up to 2 worker(s), one thread per Lean worker, PYTHONHASHSEED=0.
 Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
 Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
 All 9 pinned dependency trees clean. Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842.
 Starting cached Mathlib preflight
 All targets up-to-date (18249 jobs).
-Completed cached Mathlib preflight in 22.58 s
-Build directory: .lake/verify-pv_iwdy9
+Completed cached Mathlib preflight in 20.15 s
+Build directory: .lake/verify-gvgxp8kb
+Preserved previous local artifacts outside the build path.
 Starting Challenge
-⚠ [18250/18252] Built Challenge (9.9s)
-warning: Challenge.lean:428:8: declaration uses `sorry`
-warning: Challenge.lean:431:8: declaration uses `sorry`
-warning: Challenge.lean:434:8: declaration uses `sorry`
-warning: Challenge.lean:439:8: declaration uses `sorry`
+⚠ [18250/18252] Built Challenge (7.6s)
+warning: Challenge.lean:424:8: declaration uses `sorry`
+warning: Challenge.lean:427:8: declaration uses `sorry`
+warning: Challenge.lean:430:8: declaration uses `sorry`
+warning: Challenge.lean:435:8: declaration uses `sorry`
+warning: Challenge.lean:438:8: declaration uses `sorry`
 warning: Challenge.lean:442:8: declaration uses `sorry`
 warning: Challenge.lean:446:8: declaration uses `sorry`
 warning: Challenge.lean:450:8: declaration uses `sorry`
-warning: Challenge.lean:454:8: declaration uses `sorry`
-warning: Challenge.lean:460:8: declaration uses `sorry`
-warning: Challenge.lean:465:8: declaration uses `sorry`
-warning: Challenge.lean:468:8: declaration uses `sorry`
-warning: Challenge.lean:473:8: declaration uses `sorry`
-warning: Challenge.lean:478:8: declaration uses `sorry`
-warning: Challenge.lean:483:8: declaration uses `sorry`
-warning: Challenge.lean:490:8: declaration uses `sorry`
+warning: Challenge.lean:456:8: declaration uses `sorry`
+warning: Challenge.lean:461:8: declaration uses `sorry`
+warning: Challenge.lean:464:8: declaration uses `sorry`
+warning: Challenge.lean:469:8: declaration uses `sorry`
+warning: Challenge.lean:474:8: declaration uses `sorry`
+warning: Challenge.lean:479:8: declaration uses `sorry`
+warning: Challenge.lean:486:8: declaration uses `sorry`
+warning: Challenge.lean:495:8: declaration uses `sorry`
 warning: Challenge.lean:499:8: declaration uses `sorry`
-warning: Challenge.lean:503:8: declaration uses `sorry`
+warning: Challenge.lean:504:8: declaration uses `sorry`
 warning: Challenge.lean:508:8: declaration uses `sorry`
-warning: Challenge.lean:512:8: declaration uses `sorry`
-warning: Challenge.lean:518:8: declaration uses `sorry`
-warning: Challenge.lean:523:8: declaration uses `sorry`
-warning: Challenge.lean:532:8: declaration uses `sorry`
-warning: Challenge.lean:535:8: declaration uses `sorry`
-warning: Challenge.lean:543:8: declaration uses `sorry`
-warning: Challenge.lean:550:8: declaration uses `sorry`
-warning: Challenge.lean:559:8: declaration uses `sorry`
+warning: Challenge.lean:514:8: declaration uses `sorry`
+warning: Challenge.lean:519:8: declaration uses `sorry`
+warning: Challenge.lean:528:8: declaration uses `sorry`
+warning: Challenge.lean:531:8: declaration uses `sorry`
+warning: Challenge.lean:539:8: declaration uses `sorry`
+warning: Challenge.lean:546:8: declaration uses `sorry`
+warning: Challenge.lean:555:8: declaration uses `sorry`
+warning: Challenge.lean:564:8: declaration uses `sorry`
 warning: Challenge.lean:568:8: declaration uses `sorry`
-warning: Challenge.lean:572:8: declaration uses `sorry`
-warning: Challenge.lean:579:8: declaration uses `sorry`
-warning: Challenge.lean:587:8: declaration uses `sorry`
-warning: Challenge.lean:596:8: declaration uses `sorry`
-warning: Challenge.lean:602:8: declaration uses `sorry`
-warning: Challenge.lean:609:8: declaration uses `sorry`
-warning: Challenge.lean:618:8: declaration uses `sorry`
+warning: Challenge.lean:575:8: declaration uses `sorry`
+warning: Challenge.lean:583:8: declaration uses `sorry`
+warning: Challenge.lean:592:8: declaration uses `sorry`
+warning: Challenge.lean:598:8: declaration uses `sorry`
+warning: Challenge.lean:605:8: declaration uses `sorry`
+warning: Challenge.lean:614:8: declaration uses `sorry`
+warning: Challenge.lean:621:8: declaration uses `sorry`
 warning: Challenge.lean:626:8: declaration uses `sorry`
-warning: Challenge.lean:635:8: declaration uses `sorry`
+warning: Challenge.lean:633:8: declaration uses `sorry`
 warning: Challenge.lean:640:8: declaration uses `sorry`
-warning: Challenge.lean:647:8: declaration uses `sorry`
+warning: Challenge.lean:644:8: declaration uses `sorry`
 warning: Challenge.lean:654:8: declaration uses `sorry`
-warning: Challenge.lean:658:8: declaration uses `sorry`
+warning: Challenge.lean:659:8: declaration uses `sorry`
+warning: Challenge.lean:662:8: declaration uses `sorry`
 warning: Challenge.lean:668:8: declaration uses `sorry`
-warning: Challenge.lean:673:8: declaration uses `sorry`
-warning: Challenge.lean:676:8: declaration uses `sorry`
-warning: Challenge.lean:682:8: declaration uses `sorry`
-warning: Challenge.lean:695:8: declaration uses `sorry`
-warning: Challenge.lean:707:8: declaration uses `sorry`
-warning: Challenge.lean:725:8: declaration uses `sorry`
-warning: Challenge.lean:737:8: declaration uses `sorry`
-warning: Challenge.lean:746:8: declaration uses `sorry`
-warning: Challenge.lean:754:8: declaration uses `sorry`
-warning: Challenge.lean:765:8: declaration uses `sorry`
-warning: Challenge.lean:773:8: declaration uses `sorry`
-warning: Challenge.lean:778:8: declaration uses `sorry`
+warning: Challenge.lean:681:8: declaration uses `sorry`
+warning: Challenge.lean:693:8: declaration uses `sorry`
+warning: Challenge.lean:711:8: declaration uses `sorry`
+warning: Challenge.lean:723:8: declaration uses `sorry`
+warning: Challenge.lean:732:8: declaration uses `sorry`
+warning: Challenge.lean:740:8: declaration uses `sorry`
+warning: Challenge.lean:751:8: declaration uses `sorry`
+warning: Challenge.lean:759:8: declaration uses `sorry`
+warning: Challenge.lean:764:8: declaration uses `sorry`
+warning: Challenge.lean:784:8: declaration uses `sorry`
+warning: Challenge.lean:791:8: declaration uses `sorry`
 warning: Challenge.lean:798:8: declaration uses `sorry`
-warning: Challenge.lean:805:8: declaration uses `sorry`
 warning: Challenge.lean:812:8: declaration uses `sorry`
-warning: Challenge.lean:826:8: declaration uses `sorry`
-warning: Challenge.lean:844:8: declaration uses `sorry`
-warning: Challenge.lean:850:8: declaration uses `sorry`
-warning: Challenge.lean:854:8: declaration uses `sorry`
+warning: Challenge.lean:830:8: declaration uses `sorry`
+warning: Challenge.lean:836:8: declaration uses `sorry`
+warning: Challenge.lean:840:8: declaration uses `sorry`
+warning: Challenge.lean:845:8: declaration uses `sorry`
+warning: Challenge.lean:853:8: declaration uses `sorry`
 warning: Challenge.lean:859:8: declaration uses `sorry`
-warning: Challenge.lean:867:8: declaration uses `sorry`
-warning: Challenge.lean:873:8: declaration uses `sorry`
-warning: Challenge.lean:880:8: declaration uses `sorry`
-warning: Challenge.lean:885:8: declaration uses `sorry`
+warning: Challenge.lean:866:8: declaration uses `sorry`
+warning: Challenge.lean:871:8: declaration uses `sorry`
+warning: Challenge.lean:877:8: declaration uses `sorry`
+warning: Challenge.lean:881:8: declaration uses `sorry`
+warning: Challenge.lean:886:8: declaration uses `sorry`
 warning: Challenge.lean:891:8: declaration uses `sorry`
-warning: Challenge.lean:895:8: declaration uses `sorry`
-warning: Challenge.lean:900:8: declaration uses `sorry`
-warning: Challenge.lean:905:8: declaration uses `sorry`
-warning: Challenge.lean:912:8: declaration uses `sorry`
-warning: Challenge.lean:918:8: declaration uses `sorry`
-warning: Challenge.lean:921:8: declaration uses `sorry`
-warning: Challenge.lean:927:8: declaration uses `sorry`
-warning: Challenge.lean:933:8: declaration uses `sorry`
-warning: Challenge.lean:939:8: declaration uses `sorry`
-warning: Challenge.lean:944:8: declaration uses `sorry`
-warning: Challenge.lean:949:8: declaration uses `sorry`
-warning: Challenge.lean:957:8: declaration uses `sorry`
+warning: Challenge.lean:898:8: declaration uses `sorry`
+warning: Challenge.lean:904:8: declaration uses `sorry`
+warning: Challenge.lean:907:8: declaration uses `sorry`
+warning: Challenge.lean:913:8: declaration uses `sorry`
+warning: Challenge.lean:919:8: declaration uses `sorry`
+warning: Challenge.lean:925:8: declaration uses `sorry`
+warning: Challenge.lean:930:8: declaration uses `sorry`
+warning: Challenge.lean:935:8: declaration uses `sorry`
+warning: Challenge.lean:943:8: declaration uses `sorry`
+warning: Challenge.lean:953:8: declaration uses `sorry`
+warning: Challenge.lean:961:8: declaration uses `sorry`
 warning: Challenge.lean:967:8: declaration uses `sorry`
-warning: Challenge.lean:975:8: declaration uses `sorry`
-warning: Challenge.lean:981:8: declaration uses `sorry`
-warning: Challenge.lean:986:8: declaration uses `sorry`
+warning: Challenge.lean:972:8: declaration uses `sorry`
 Build completed successfully (18252 jobs).
-Completed Challenge in 19.16 s
+Completed Challenge in 15.60 s
 Starting Solution
-✔ [18250/18514] Built Pinch.UnitForms (12s)
-✔ [18251/18514] Built Pinch.Defs (12s)
-✔ [18254/18514] Built Pinch.Square (7.5s)
-✔ [18255/18514] Built Pinch.Barrier (9.6s)
-✔ [18256/18514] Built Pinch.Vertex (6.4s)
-✔ [18257/18514] Built Pinch.Compactness (5.4s)
-✔ [18259/18514] Built Pinch.Evolution (5.6s)
-✔ [18264/18514] Built Pinch.Basic (5.8s)
-✔ [18265/18514] Built Pinch.Tensor (5.5s)
-✔ [18266/18514] Built Pinch.Shells (6.9s)
-✔ [18267/18514] Built Pinch.Wave (5.9s)
-✔ [18272/18514] Built Pinch.WeightedBarrier (8.4s)
-✔ [18274/18514] Built Pinch.Range (7.8s)
-✔ [18275/18514] Built Pinch.UV (7.7s)
-✔ [18276/18514] Built Pinch.Dyadic (8.2s)
-✔ [18280/18514] Built Pinch.CellNorm (7.6s)
-✔ [18282/18514] Built Pinch.Atom (6.6s)
-✔ [18284/18514] Built Pinch.Depth (7.4s)
-✔ [18286/18514] Built Pinch.CellLR (5.7s)
-✔ [18287/18514] Built Pinch.Drude (6.1s)
-✔ [18290/18514] Built Pinch.Resolvent (6.6s)
-✔ [18292/18514] Built Pinch.LayerSums (4.0s)
-✔ [18294/18514] Built Pinch.CellSupport (5.0s)
-✔ [18296/18514] Built Pinch.Weak (7.2s)
-✔ [18298/18514] Built Pinch.Active (6.5s)
-✔ [18300/18514] Built Pinch.Layer (9.6s)
-✔ [18302/18514] Built Pinch.BoxLayers (8.4s)
-✔ [18303/18514] Built Pinch.Spectral (7.7s)
-✔ [18304/18514] Built Pinch.Fourier (7.2s)
-✔ [18308/18514] Built Pinch.Band (7.0s)
-✔ [18309/18514] Built Pinch.CutTensor (5.9s)
-✔ [18310/18514] Built Pinch.Local (7.2s)
-✔ [18311/18514] Built Pinch.Taper (7.2s)
-✔ [18314/18514] Built Pinch.Cauchy (5.1s)
-✔ [18318/18514] Built Pinch.Pulse (5.5s)
-✔ [18319/18514] Built Pinch.Kubo (5.4s)
-✔ [18320/18514] Built Pinch.Discrete (5.3s)
-✔ [18322/18514] Built Pinch.Retarded (6.7s)
-✔ [18325/18514] Built Pinch.Bootstrap (7.3s)
-✔ [18328/18514] Built Pinch.Probe (5.6s)
-✔ [18329/18514] Built Pinch.Worldline (5.2s)
-✔ [18332/18514] Built Pinch.PureAtoms (4.9s)
-✔ [18333/18514] Built Pinch.Cutoff (6.5s)
-✔ [18336/18514] Built Pinch.Lines (4.4s)
-✔ [18337/18514] Built Pinch.Cone (5.2s)
-✔ [18338/18514] Built Pinch.Frequency (4.9s)
-✔ [18341/18514] Built Pinch.Winding (4.9s)
-✔ [18343/18514] Built Pinch.Moment (4.0s)
-✔ [18346/18514] Built Pinch.Log (5.9s)
-✔ [18347/18514] Built Pinch.Ward (5.6s)
-✔ [18350/18514] Built Pinch.BoxKernel (6.3s)
-✔ [18351/18514] Built Pinch.Tail (5.3s)
-✔ [18354/18514] Built Pinch.RandomPhase (9.8s)
-✔ [18355/18514] Built Pinch.Structure (6.2s)
-✔ [18356/18514] Built Pinch.Dini (6.6s)
-✔ [18357/18514] Built Pinch.Endpoint (6.7s)
-✔ [18362/18514] Built Pinch.Commutator (6.1s)
-✔ [18364/18514] Built Pinch.Sum (6.5s)
-✔ [18365/18514] Built Pinch.Process (4.9s)
-✔ [18367/18514] Built Pinch.Scaling (5.4s)
-✔ [18370/18514] Built Pinch.Static (5.8s)
-✔ [18372/18514] Built Pinch.Moves (5.4s)
-✔ [18374/18514] Built Pinch.Tilt (6.9s)
-✔ [18375/18514] Built Pinch.Bulk (5.9s)
-✔ [18378/18514] Built Pinch.Dynamic (6.4s)
-✔ [18379/18514] Built Pinch.Soft (5.9s)
-✔ [18380/18514] Built Pinch.Exclusion (5.7s)
-✔ [18384/18514] Built Pinch.Thermodynamic (5.5s)
-✔ [18385/18514] Built Pinch.Chernoff (5.1s)
-✔ [18388/18514] Built Pinch.AllLag (5.6s)
-✔ [18390/18514] Built Pinch.Markov (5.8s)
-✔ [18392/18514] Built Pinch.Characteristic (7.4s)
-✔ [18394/18514] Built Pinch.Pressure (7.7s)
-✔ [18396/18514] Built Pinch.CutBox (6.0s)
-✔ [18398/18514] Built Pinch.Smooth (6.1s)
-✔ [18400/18514] Built Pinch.Penalty (5.7s)
-✔ [18402/18514] Built Pinch.MatrixProbe (6.0s)
-✔ [18404/18514] Built Pinch.EnergyFloor (5.0s)
-✔ [18406/18514] Built Pinch.Partition (5.5s)
-✔ [18408/18514] Built Pinch.Lehmann (5.6s)
-✔ [18410/18514] Built Pinch.Separate (5.1s)
-✔ [18412/18514] Built Pinch.Laplace (5.2s)
-✔ [18414/18514] Built Pinch.GroundCut (5.0s)
-✔ [18416/18514] Built Pinch.State (5.8s)
-✔ [18418/18514] Built Pinch.Pair (5.0s)
-✔ [18420/18514] Built Pinch.Support (14s)
-✔ [18422/18514] Built Pinch.Contact (6.0s)
-✔ [18424/18514] Built Pinch.Duhamel (7.9s)
-✔ [18426/18514] Built Pinch.CellPlanar (5.5s)
-✔ [18428/18514] Built Pinch.Peierls (5.4s)
-✔ [18430/18514] Built Pinch.Window (6.8s)
-✔ [18432/18514] Built Pinch.Difference (7.8s)
-✔ [18433/18514] Built Pinch.Planar (6.1s)
-✔ [18436/18514] Built Pinch.Passivity (5.8s)
-✔ [18437/18514] Built Pinch.Transition (5.6s)
-✔ [18440/18514] Built Pinch.Grid (6.5s)
-✔ [18442/18514] Built Pinch.PathBox (7.6s)
-✔ [18444/18514] Built Pinch.Torus (7.3s)
-✔ [18446/18514] Built Pinch.Channels (7.1s)
-✔ [18448/18514] Built Pinch.Closed (7.9s)
-✔ [18450/18514] Built Pinch.NoElastic (8.5s)
-✔ [18451/18514] Built Pinch.CellSpectral (8.1s)
-✔ [18454/18514] Built Pinch.WindowWard (8.1s)
-✔ [18456/18514] Built Pinch.SquareLimit (7.0s)
-✔ [18458/18514] Built Pinch.ShortTime (7.4s)
-✔ [18460/18514] Built Pinch.PulsedSquare (6.2s)
-✔ [18462/18514] Built Pinch.CutBoxResponse (5.7s)
-✔ [18464/18514] Built Pinch.Continuum (4.8s)
-✔ [18466/18514] Built Pinch.Comparison (6.1s)
-✔ [18468/18514] Built Pinch.Increment (6.8s)
-✔ [18470/18514] Built Pinch.Propagation (6.9s)
-✔ [18472/18514] Built Pinch.Probes (6.2s)
-✔ [18474/18514] Built Pinch.HardScale (8.6s)
-✔ [18476/18514] Built Pinch.Sampling (10s)
-✔ [18478/18514] Built Pinch.SharpStatic (7.3s)
-✔ [18480/18514] Built Pinch.TimeFilters (7.0s)
-✔ [18482/18514] Built Pinch.MovingTest (5.1s)
-✔ [18484/18514] Built Pinch.HeatTransform (8.5s)
-✔ [18486/18514] Built Pinch.Thresholds (8.8s)
-✔ [18488/18514] Built Pinch.HeatRate (8.1s)
-✔ [18490/18514] Built Pinch.Ballistic (10s)
-✔ [18492/18514] Built Pinch.TimeSlope (4.9s)
-✔ [18494/18514] Built Pinch.EnergyWindows (7.5s)
-✔ [18496/18514] Built Pinch.TwoDilations (4.9s)
-✔ [18498/18514] Built Pinch.DensityCriterion (4.5s)
-✔ [18500/18514] Built Pinch.DyadTime (5.0s)
-✔ [18502/18514] Built Pinch.TimeMesh (5.8s)
-✔ [18504/18514] Built Pinch.Adjacent (4.8s)
-✔ [18506/18514] Built Pinch.Observables (4.8s)
-✔ [18508/18514] Built Pinch.FineGrid (4.0s)
-✔ [18510/18514] Built Pinch.GridRatios (5.2s)
-✔ [18512/18514] Built Solution (5.3s)
+✔ [18249/18307] Built Pinch.Defs (5.6s)
+✔ [18251/18351] Built Pinch.Barrier (5.7s)
+✔ [18253/18351] Built Pinch.Evolution (3.6s)
+✔ [18255/18351] Built Pinch.Basic (4.1s)
+✔ [18257/18351] Built Pinch.Compactness (3.4s)
+✔ [18259/18351] Built Pinch.Range (3.6s)
+✔ [18260/18375] Built Pinch.UV (3.5s)
+✔ [18263/18377] Built Pinch.Dyadic (4.5s)
+✔ [18265/18407] Built Pinch.Vertex (3.7s)
+✔ [18267/18419] Built Pinch.Atom (3.8s)
+✔ [18269/18419] Built Pinch.Square (3.6s)
+✔ [18270/18421] Built Pinch.Drude (3.8s)
+✔ [18273/18421] Built Pinch.Resolvent (4.3s)
+✔ [18274/18421] Built Pinch.Wave (3.4s)
+✔ [18276/18427] Built Pinch.Tensor (3.3s)
+✔ [18279/18427] Built Pinch.Shells (4.3s)
+✔ [18281/18427] Built Pinch.CellNorm (3.4s)
+✔ [18283/18437] Built Pinch.Weak (4.4s)
+✔ [18285/18445] Built Pinch.CellLR (3.5s)
+✔ [18287/18445] Built Pinch.Layer (4.2s)
+✔ [18289/18445] Built Pinch.Depth (4.6s)
+✔ [18291/18445] Built Pinch.CellSupport (2.0s)
+✔ [18292/18451] Built Pinch.Fourier (3.5s)
+✔ [18294/18451] Built Pinch.Spectral (3.6s)
+✔ [18297/18451] Built Pinch.LayerSums (3.8s)
+✔ [18298/18451] Built Pinch.Band (3.0s)
+✔ [18300/18451] Built Pinch.Local (3.6s)
+✔ [18302/18451] Built Pinch.Pulse (3.9s)
+✔ [18305/18451] Built Pinch.Active (3.5s)
+✔ [18306/18451] Built Pinch.Cauchy (3.8s)
+✔ [18307/18451] Built Pinch.Kubo (3.6s)
+✔ [18309/18451] Built Pinch.Discrete (3.7s)
+✔ [18310/18451] Built Pinch.Retarded (3.6s)
+✔ [18311/18451] Built Pinch.Bootstrap (3.7s)
+✔ [18313/18451] Built Pinch.Worldline (3.6s)
+✔ [18319/18451] Built Pinch.Cutoff (4.2s)
+✔ [18320/18451] Built Pinch.BoxLayers (3.6s)
+✔ [18322/18451] Built Pinch.Probe (3.8s)
+✔ [18323/18451] Built Pinch.PureAtoms (3.5s)
+✔ [18324/18451] Built Pinch.Cone (4.2s)
+✔ [18325/18451] Built Pinch.Frequency (3.7s)
+✔ [18328/18451] Built Pinch.Winding (3.8s)
+✔ [18333/18451] Built Pinch.Moment (3.9s)
+✔ [18334/18451] Built Pinch.Log (4.4s)
+✔ [18336/18451] Built Pinch.CutTensor (3.1s)
+✔ [18337/18451] Built Pinch.Lines (3.5s)
+✔ [18340/18451] Built Pinch.BoxKernel (4.2s)
+✔ [18343/18451] Built Pinch.Tail (3.6s)
+✔ [18344/18451] Built Pinch.RandomPhase (6.8s)
+✔ [18345/18451] Built Pinch.Structure (4.3s)
+✔ [18347/18451] Built Pinch.Dini (4.6s)
+✔ [18348/18453] Built Pinch.Endpoint (4.6s)
+✔ [18353/18453] Built Pinch.Ward (3.8s)
+✔ [18354/18453] Built Pinch.Sum (4.3s)
+✔ [18355/18453] Built Pinch.Process (3.3s)
+✔ [18358/18453] Built Pinch.Scaling (3.6s)
+✔ [18360/18453] Built Pinch.Static (3.9s)
+✔ [18363/18453] Built Pinch.Commutator (3.6s)
+✔ [18365/18453] Built Pinch.WeightedBarrier (4.5s)
+✔ [18366/18453] Built Pinch.Bulk (3.3s)
+✔ [18368/18453] Built Pinch.Dynamic (3.4s)
+✔ [18371/18453] Built Pinch.Soft (3.4s)
+✔ [18373/18453] Built Pinch.Exclusion (3.5s)
+✔ [18375/18475] Built Pinch.Moves (3.7s)
+✔ [18377/18475] Built Pinch.Tilt (4.0s)
+✔ [18378/18475] Built Pinch.AllLag (3.3s)
+✔ [18381/18493] Built Pinch.Markov (3.4s)
+✔ [18382/18493] Built Pinch.Characteristic (3.6s)
+✔ [18385/18495] Built Pinch.Taper (3.8s)
+✔ [18387/18495] Built Pinch.Thermodynamic (3.9s)
+✔ [18390/18514] Built Pinch.UnitForms (3.9s)
+✔ [18392/18514] Built Pinch.Chernoff (3.1s)
+✔ [18394/18514] Built Pinch.Pressure (3.1s)
+✔ [18396/18514] Built Pinch.CutBox (2.9s)
+✔ [18398/18514] Built Pinch.Smooth (3.6s)
+✔ [18400/18514] Built Pinch.Penalty (3.2s)
+✔ [18402/18514] Built Pinch.MatrixProbe (3.6s)
+✔ [18404/18514] Built Pinch.EnergyFloor (3.5s)
+✔ [18406/18514] Built Pinch.Partition (3.5s)
+✔ [18408/18514] Built Pinch.Lehmann (3.7s)
+✔ [18410/18514] Built Pinch.Separate (3.5s)
+✔ [18412/18514] Built Pinch.Laplace (3.5s)
+✔ [18414/18514] Built Pinch.GroundCut (3.0s)
+✔ [18416/18514] Built Pinch.State (3.9s)
+✔ [18418/18514] Built Pinch.Pair (3.1s)
+✔ [18420/18514] Built Pinch.Support (3.4s)
+✔ [18422/18514] Built Pinch.Contact (3.7s)
+✔ [18424/18514] Built Pinch.Duhamel (5.6s)
+✔ [18426/18514] Built Pinch.CellPlanar (4.1s)
+✔ [18428/18514] Built Pinch.Peierls (3.8s)
+✔ [18430/18514] Built Pinch.Window (3.0s)
+✔ [18432/18514] Built Pinch.Difference (3.9s)
+✔ [18433/18514] Built Pinch.Planar (3.7s)
+✔ [18436/18514] Built Pinch.Passivity (3.0s)
+✔ [18437/18514] Built Pinch.Transition (3.6s)
+✔ [18440/18514] Built Pinch.Grid (3.6s)
+✔ [18442/18514] Built Pinch.PathBox (3.6s)
+✔ [18444/18514] Built Pinch.Torus (3.9s)
+✔ [18446/18514] Built Pinch.Channels (3.9s)
+✔ [18448/18514] Built Pinch.Closed (3.6s)
+✔ [18450/18514] Built Pinch.NoElastic (3.5s)
+✔ [18451/18514] Built Pinch.CellSpectral (3.7s)
+✔ [18454/18514] Built Pinch.WindowWard (3.7s)
+✔ [18456/18514] Built Pinch.SquareLimit (3.4s)
+✔ [18458/18514] Built Pinch.ShortTime (3.9s)
+✔ [18460/18514] Built Pinch.PulsedSquare (3.7s)
+✔ [18462/18514] Built Pinch.CutBoxResponse (3.4s)
+✔ [18464/18514] Built Pinch.Continuum (2.9s)
+✔ [18466/18514] Built Pinch.Comparison (3.3s)
+✔ [18468/18514] Built Pinch.Increment (3.5s)
+✔ [18470/18514] Built Pinch.Propagation (3.6s)
+✔ [18472/18514] Built Pinch.Probes (3.0s)
+✔ [18474/18514] Built Pinch.HardScale (3.3s)
+✔ [18476/18514] Built Pinch.Sampling (4.0s)
+✔ [18478/18514] Built Pinch.SharpStatic (3.6s)
+✔ [18480/18514] Built Pinch.TimeFilters (3.6s)
+✔ [18482/18514] Built Pinch.MovingTest (2.0s)
+✔ [18484/18514] Built Pinch.HeatTransform (3.5s)
+✔ [18486/18514] Built Pinch.Thresholds (3.6s)
+✔ [18488/18514] Built Pinch.HeatRate (3.4s)
+✔ [18490/18514] Built Pinch.Ballistic (5.3s)
+✔ [18492/18514] Built Pinch.EnergyWindows (4.4s)
+✔ [18494/18514] Built Pinch.TimeSlope (3.4s)
+✔ [18496/18514] Built Pinch.TwoDilations (3.7s)
+✔ [18498/18514] Built Pinch.DensityCriterion (2.9s)
+✔ [18500/18514] Built Pinch.DyadTime (3.6s)
+✔ [18502/18514] Built Pinch.TimeMesh (4.4s)
+✔ [18504/18514] Built Pinch.Adjacent (3.4s)
+✔ [18506/18514] Built Pinch.Observables (3.7s)
+✔ [18508/18514] Built Pinch.FineGrid (3.9s)
+✔ [18510/18514] Built Pinch.GridRatios (3.6s)
+✔ [18512/18514] Built Solution (4.1s)
 Build completed successfully (18514 jobs).
-Completed Solution in 498.04 s
+Completed Solution in 289.36 s
 --- Axioms.lean ---
 'Pinch.regular_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Pinch.optical_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -268,7 +268,6 @@ Completed Solution in 498.04 s
 'Pinch.dynamic_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Pinch.coexistence_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Pinch.charge_concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Pinch.additive_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Pinch.bm4_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Pinch.zero_frequency_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Pinch.optical_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -316,7 +315,7 @@ Completed Solution in 498.04 s
 'Pinch.integrated_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Pinch.integrated_weight_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Pinch.sampled_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
---- .lake/verify-pv_iwdy9/Restated.lean ---
+--- .lake/verify-gvgxp8kb/Restated.lean ---
 'Restated.regular_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Restated.optical_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Restated.relative_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -351,7 +350,6 @@ Completed Solution in 498.04 s
 'Restated.dynamic_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Restated.coexistence_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Restated.charge_concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Restated.additive_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Restated.bm4_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Restated.zero_frequency_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Restated.optical_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -406,41 +404,41 @@ Completed Solution in 498.04 s
 '_private.scripts.Downstream.0.DownstreamCheck.fixed_mesh_two_three' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-Checked 82 public targets, 110 definition bodies and 82 independent restatements, and downstream client applications.
+Checked 81 public targets, 109 definition bodies and 81 independent restatements, and downstream client applications.
 Starting module, declaration and interface audit
 Checked module inventory for all 132 solution modules.
 Solution implementation details for 0 recursive definitions.
-Recorded dependencies for 60628 declarations, including external libraries.
-Solution checked 1881 entries (1873 distinct names), including 1578 theorem and 291 definition entries.
+Recorded dependencies for 60627 declarations, including external libraries.
+Solution checked 1880 entries (1872 distinct names), including 1577 theorem and 291 definition entries.
 Challenge model implementation details for 0 recursive definitions.
-Challenge model checked 117 entries (117 distinct names), including 7 theorem and 110 definition entries.
-82 independent statement placeholders, outside the solution.
-110 model declarations match, including their definition bodies.
-Verified types and dependencies for all 82 comparison targets.
+Challenge model checked 116 entries (116 distinct names), including 7 theorem and 109 definition entries.
+81 independent statement placeholders, outside the solution.
+109 model declarations match, including their definition bodies.
+Verified types and dependencies for all 81 comparison targets.
 Local interface check only. No export or kernel replay.
-Completed module, declaration and interface audit in 167.28 s
-Package: 155 files, 993715 bytes. Lean: 136 files, maximum 996 lines.
-Challenge: 996 lines, 76815 bytes. 82 statement slots, none in proof files.
+Completed module, declaration and interface audit in 20.12 s
+Package: 157 files, 1045550 bytes. Lean: 136 files, maximum 982 lines.
+Challenge: 982 lines, 75809 bytes. 81 statement slots, none in proof files.
 Solution: 132 modules, all reachable from Solution.
-Lean SHA256   41d155aad59cb60197e07c8c8fad5f5caf18825636dc9de7bdac2bb5689c7298
-Inputs SHA256 068616893d08a44029400b9e92a0b6198449f52a0cb269bcd11925b4a727ff54
-All local Lean checks passed in 771.14 s.
-      771.30 real       440.26 user       341.87 sys
-          3061891072  maximum resident set size
+Lean SHA256   a64be7446b161a5048e38a0ebeba856dfe9de09f36d796d0e0f17f2ac0f231f2
+Inputs SHA256 da4d19da085bdb469bc8be14414deed4f16c351e26daf816c8376ed8347d7814
+All local Lean checks passed in 362.81 s.
+      362.96 real       316.33 user       195.25 sys
+          5881856000  maximum resident set size
                    0  average shared memory size
                    0  average unshared data size
                    0  average unshared stack size
-            38332135  page reclaims
-             1663578  page faults
+            36907810  page reclaims
+               87206  page faults
                    0  swaps
                    0  block input operations
                    0  block output operations
                    0  messages sent
                    0  messages received
                    0  signals received
-              396252  voluntary context switches
-             7463831  involuntary context switches
-          2516937364  instructions retired
-          1050807023  cycles elapsed
-            16876024  peak memory footprint
-Ended 2026-12-24T19:20:46.483374Z (elapsed 771.30s, exit 0)
+              323329  voluntary context switches
+             4786713  involuntary context switches
+          2298476336  instructions retired
+           753173925  cycles elapsed
+            16843160  peak memory footprint
+Ended 2026-12-25T16:46:52.686565Z (elapsed 363.73s, exit 0)

@@ -180,7 +180,7 @@ public def main (args : List String) : IO Unit := do
     `Pinch.lines, `Pinch.boxS, `Pinch.boxJ, `Pinch.doubleCharge, `Pinch.rho,
     `Pinch.LocalMoves, `Pinch.absorption, `Pinch.PathScale, `Pinch.sqMass,
     `Pinch.meanQ, `Pinch.energyQ, `Pinch.deviation, `Pinch.SeparatedBoxes,
-    `Pinch.Layers, `Pinch.penalty, `Pinch.evolve, `Pinch.bracket,
+    `Pinch.Layers, `Pinch.evolve, `Pinch.bracket,
     `Pinch.ShortRange, `Pinch.speed, `Pinch.BoxKernel, `Pinch.BoxLimit,
     `Pinch.amp, `Pinch.expect, `Pinch.currentTime, `Pinch.plane, `Pinch.vertex,
     `Pinch.axisCurrent, `Pinch.Supported, `Pinch.localCurrent, `Pinch.bonds,
