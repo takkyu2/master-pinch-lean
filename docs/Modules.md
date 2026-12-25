@@ -92,7 +92,7 @@ and [`scripts/Downstream.lean`](../scripts/Downstream.lean).
 | 73 | [Pressure](../Pinch/Pressure.lean) | 106 | [Chernoff](../Pinch/Chernoff.lean) | Box-charge deviation bounds from one-sided pressure derivatives (coexistence_tails, charge_concentration) |
 | 74 | [CutBox](../Pinch/CutBox.lean) | 59 | [Pressure](../Pinch/Pressure.lean) | Separating interior and exterior trial energies across a boundary cut |
 | 75 | [Smooth](../Pinch/Smooth.lean) | 136 | [CutBox](../Pinch/CutBox.lean) | Smooth linear layer ramps bridging Layers and SeparatedBoxes to cubic exponential tails |
-| 76 | [Penalty](../Pinch/Penalty.lean) | 135 | [Smooth](../Pinch/Smooth.lean) | Hermitian functional-calculus bounds proving the neutral ground-space plateau (additive_plateau) |
+| 76 | [Penalty](../Pinch/Penalty.lean) | 135 | [Smooth](../Pinch/Smooth.lean) | Hermitian functional-calculus bounds proving the neutral real quadratic-form plateau (additive_plateau) |
 | 77 | [EnergyFloor](../Pinch/EnergyFloor.lean) | 90 | [Penalty](../Pinch/Penalty.lean) | Rayleigh-quotient energy minimization and normalized ground-state extraction |
 | 78 | [MatrixProbe](../Pinch/MatrixProbe.lean) | 73 | [Penalty](../Pinch/Penalty.lean) | Existence of Eigenbox and finite-volume elastic-subtracted commutator bound (matrix_commutator) |
 | 79 | [Lehmann](../Pinch/Lehmann.lean) | 89 | [MatrixProbe](../Pinch/MatrixProbe.lean), [Evolution](../Pinch/Evolution.lean) | Time-dependent matrix expectations in an energy eigenbasis for retarded commutators |

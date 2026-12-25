@@ -278,8 +278,12 @@ Using these bounds:
 * [`Pinch/Static.lean`](../Pinch/Static.lean) and
   [`Pinch/Soft.lean`](../Pinch/Soft.lean) substitute $\nu = p \ell_p^2$ into
   $X_{\ge b}(p) \le p^2(b^{-2} + \nu^{-2}) F_\nu(p)$ to obtain the logarithmic
-  high-energy static susceptibility bound (`static_pinch`) and extended-real concentration
-  below $B p^{3/2} \ell_p$ (`susceptibility_scale`).
+  high-energy static susceptibility bound and absolute decay
+  $X_{\ge b(p)}(p) \to 0$ whenever $b(p)/(p^{3/2}\ell_p) \to \infty$ (yielding
+  an eventual lower bound $2 \int_{(0, b(p))} E^{-1}\thinspace dS_p(E) \ge c/2$
+  whenever $E^{-1}$ is $S_p$-integrable and $X_{S_p} \ge c > 0$ eventually;
+  `static_pinch`) together with extended-real concentration below
+  $B p^{3/2} \ell_p$ (`susceptibility_scale`).
 * [`Pinch/Scaling.lean`](../Pinch/Scaling.lean) and
   [`Pinch/Dynamic.lean`](../Pinch/Dynamic.lean) evaluate `PathScale` along two
   rays $\nu = p^{d_1}, p^{d_2}$ with $0 < d_1 < d_2 < \min(1, z)$, forcing
@@ -291,10 +295,11 @@ Using these bounds:
   [`Pinch/Exclusion.lean`](../Pinch/Exclusion.lean) establish the weighted
   Cauchy–Schwarz commutator inequality
   $\lvert \langle [A, B] \rangle_+ \rvert^2 \le p^2 F_\nu(p)(X_B + M_B/\nu^2)$
-  (where $X_B = 2 \int E^{-1}\thinspace dS_B(E)$ and
-  $M_B = 2 \int E\thinspace dS_B(E)$ for the positive-energy spectrum $S_B$ of
-  $B$; `commutator`, `matrix_commutator`), construct the zero-energy
-  counterexample showing why the elastic projection must be subtracted
+  for admissible inelastic probe spectra $S_B$ (`Inelastic`, with finite total
+  weight and finite first energy moment $M_B = 2 \int E\thinspace dS_B(E) < \infty$)
+  and integrable $E^{-1}$ ($X_B = 2 \int E^{-1}\thinspace dS_B(E) < \infty$;
+  `commutator`, `matrix_commutator`), construct the zero-energy counterexample
+  showing why the elastic projection must be subtracted
   (`elastic_counterexample`), and prove the `LocalDisk` probe exclusion
   (`probe_pinch`).
 
@@ -497,8 +502,10 @@ Under `SquareLimit` and `UpperAt` alone:
 * [`Pinch/SharpStatic.lean`](../Pinch/SharpStatic.lean) concentrates `extX`
   below $B p^{3/2}$ to any tolerance $\varepsilon > 0$ (`susceptibility_no_log`)
   and strengthens the projected commutator inequality to
-  $X_B + M_B/\nu^2 \ge d/(\nu + p)$ for every $\nu > 0$ at small $p$
-  (`commutator_no_log`).
+  $X_B + M_B/\nu^2 \ge d/(\nu + p)$ for every $\nu > 0$ at small $p$ whenever
+  $S_B$ is an admissible inelastic spectrum (finite total weight and finite
+  first energy moment $M_B < \infty$) with integrable $E^{-1}$ ($X_B < \infty$)
+  and overlap at least $c p$ (`commutator_no_log`).
 * [`Pinch/Ballistic.lean`](../Pinch/Ballistic.lean) integrates the
   logarithm-free change bound $L p^2 / \nu^3$ over $[r, \infty)$ for
   $0 < p \le r$ to prove $S_p([r, \infty))/p^2 = W(1/r)/2 + O(1)$ uniformly in
@@ -545,10 +552,15 @@ For concrete square-torus `CellTerms`,
 ground-energy excess $G = o(r^2)$, to prove `square_concentration`.
 
 Separately, [`Pinch/Penalty.lean`](../Pinch/Penalty.lean) uses the continuous
-functional calculus for Hermitian matrices ($|A_j| \ge \pm A_j$) to prove that
-adding $\varepsilon \sum_j \lvert A_j \rvert$ to $H \ge 0$ when $\sum_j A_j = N$
-and $A_j \psi = 0$ opens a neutral ground-space plateau across
-$\lvert t \rvert < \varepsilon$ (`additive_plateau`).
+functional calculus for Hermitian matrices ($\lvert A_j \rvert \ge \pm A_j$) to
+prove that for any finite matrix $H$ with nonnegative real quadratic form
+$\mathrm{Re}\langle x, H x \rangle \ge 0$ and unit zero eigenvector $\psi$
+($H \psi = 0$), adding $\varepsilon \sum_j \lvert A_j \rvert - t N$ for
+Hermitian constraints $A_j$ satisfying $\sum_j A_j = N$ and $A_j \psi = 0$
+produces a neutral plateau for the real quadratic form
+$\mathrm{Re}\langle x, L x \rangle$ across $\lvert t \rvert < \varepsilon$
+(`additive_plateau`), yielding a spectral ground-space plateau when $H$ is
+Hermitian.
 
 ---
 
@@ -556,10 +568,12 @@ $\lvert t \rvert < \varepsilon$ (`additive_plateau`).
 
 Fix a block length $\Delta > 0$ and write $W_n = W(n\Delta)$, $c_0 = W_1$, and
 $c_k = \mathrm{corr}\; \mu\; D\; \Delta\; k$. Under `matchesPulse`,
-[`Pinch/Worldline.lean`](../Pinch/Worldline.lean) differentiates the centered
-characteristic function at zero to identify $\mathrm{Var}(X_{n+k} - X_k) = W_n$
-and obtains disjoint block covariances by polarization (`pulse_variance`,
-`thermodynamic_covariance`). Since $2 c_k = W_{k+1} - 2 W_k + W_{k-1}$ cancels
+[`Pinch/Worldline.lean`](../Pinch/Worldline.lean) differentiates the real part of
+the centered characteristic function at zero to identify $\mathrm{Var}(X_{n+k} - X_k) = W_n$
+and obtains disjoint block covariances by polarization (`pulse_variance`, and
+`thermodynamic_covariance` for any real normalization sequence $V_j$, yielding
+per-volume limits when $V_j > 0$ eventually). Since
+$2 c_k = W_{k+1} - 2 W_k + W_{k-1}$ cancels
 the linear Drude term $D \tau$, the energy representation immediately gives
 $c_k \le 0$ for all $k \ge 1$ and the sum rule
 $c_0 + 2 \sum_{k \ge 1} c_k = D \Delta$ ([`Pinch/Sum.lean`](../Pinch/Sum.lean),
@@ -592,7 +606,12 @@ $d_{a i j} = \sum_b x(u_b)[n_{a+u_b}(i) - n_{a+u_b}(j)]$.
 [`Pinch/NoElastic.lean`](../Pinch/NoElastic.lean), and
 [`Pinch/PulsedSquare.lean`](../Pinch/PulsedSquare.lean) carry out the
 second-order Duhamel expansion with continuous bounded energy kernel
-$\int_0^\tau (\tau - u) e^{-u \lvert E \rvert}\thinspace du$. Because a
+$\int_0^\tau (\tau - u) e^{-u \lvert E \rvert}\thinspace du$, matching
+centered cosine expectations `ctest` to the real part
+$\mathrm{Re}\langle \psi, e^{-n\Delta H(\theta)} \psi \rangle$ near $\theta = 0$
+(in abstract `PathBox`, Hermiticity is assumed for the untwisted sum and first
+twist derivative `jumpJ` but not for `tiltedH` away from $\theta = 0$, whereas
+`fieldH` in `PulsedSquare` is Hermitian for every real $\theta$). Because a
 nonzero zero-energy current amplitude would contribute a negative quadratic
 term $-\tau^2$ against linear contact growth, arbitrarily long positive pulses
 eliminate elastic current lines both in finite volume and after taking weak

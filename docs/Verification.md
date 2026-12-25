@@ -22,7 +22,7 @@ and end of the clean build. Subsequent documentation and
 [`formalization.yaml`](../formalization.yaml) metadata refinements left all 136
 Lean source files (`Lean SHA256: 41d155aa...`), `comparator.json`, `LICENSE`,
 toolchain pins, and verification scripts byte-for-byte unchanged while updating
-the 147-file verification input digest (`Inputs SHA256`) to `93ccebde...`, as
+the 147-file verification input digest (`Inputs SHA256`) to `9c23d011...`, as
 confirmed by `python3 -B scripts/check.py --manifest` and the
 `PalomarSubmission` (`063828e4d5a13cb3a5f7a5f853b3c320e2d980dc`) static suite.
 
@@ -163,7 +163,7 @@ Lean core dependencies) reachable from the 1,873 distinct local declarations in
 | `LICENSE` SHA-256 | `cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30` (verbatim Apache-2.0) |
 | `con-ron` binary SHA-256 | `7465bff67f9fdb1313bae4ad3cd32a876b8271bd09143e28c78ed452649fa6b3` |
 | `Lean SHA256` (136 Lean files) | `41d155aad59cb60197e07c8c8fad5f5caf18825636dc9de7bdac2bb5689c7298` |
-| `Inputs SHA256` (147 verification inputs) | `93ccebde192b1e6cabc906de41deb7d546b48c48b60e9c2f57019a9e25fe8902` |
+| `Inputs SHA256` (147 verification inputs) | `9c23d0114d7f18581090e9d60e4e9046b1762b1cdd458ad0867a49e2109a914d` |
 | Lean source inventory | 136 files, 16,217 physical lines, 767,032 bytes; every file starts with `module`; longest file `Challenge.lean` at 996 physical lines |
 | `Challenge.lean` | 996 physical lines, 76,815 bytes; sole import `public import Mathlib` |
 
@@ -183,7 +183,7 @@ at commit `063828e4d5a13cb3a5f7a5f853b3c320e2d980dc`, we ran its metadata
 validator (`submission_contract.py`), source inspector
 (`source_requirements.py`), comparator and manifest checks
 (`verify_submission.py`), and live ORCID record validation
-(`orcid_validation.py`, verified `2026-12-24T19:37:15Z`) locally against this
+(`orcid_validation.py`, verified `2026-12-25T15:45:12Z`) locally against this
 standalone repository. As recorded in
 [`docs/verification/registry.log`](verification/registry.log), all checks
 passed: `v0.4` metadata (`original`, `substantive-development`), ORCID
@@ -205,7 +205,7 @@ VERIFY_JOBS=2 ./scripts/verify.sh
 ./scripts/compare.sh
 ```
 
-On GitHub Actions (once the repository is public),
+On GitHub Actions,
 [`.github/workflows/palomar-preflight.yml`](../.github/workflows/palomar-preflight.yml)
 invokes the official `PalomarRegistry/PalomarSubmission` workflow pinned at
 `063828e4d5a13cb3a5f7a5f853b3c320e2d980dc` on `palomar-standard-v1`.

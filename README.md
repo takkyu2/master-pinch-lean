@@ -108,8 +108,10 @@ susceptibility below $B p^{3/2}$ (for some $B > 0$ depending on $\varepsilon$)
 to any fixed absolute tolerance $\varepsilon > 0$ (even if total static response
 is infinite), and [`commutator_no_log`](Challenge.lean#L967) forces
 $X_B + M_B / \nu^2 \ge d / (\nu + p)$ (for some $d > 0$) for every $\nu > 0$ at
-small $p$ for any probe $B$ with finite static susceptibility
-$X_B = 2 \int E^{-1}\thinspace dS_B(E)$, first moment $M_B = 2 \int E\thinspace dS_B(E)$,
+small $p$ for any probe $B$ whose positive-energy spectrum $S_B$ is an
+admissible inelastic measure (`Inelastic`, having finite total weight and
+finite first energy moment $M_B = 2 \int E\thinspace dS_B(E) < \infty$) with
+integrable $E^{-1}$ (finite static susceptibility $X_B = 2 \int E^{-1}\thinspace dS_B(E) < \infty$)
 and elastic-subtracted charge commutator overlap at least $c p$ ($c > 0$), with
 [`elastic_counterexample`](Challenge.lean#L532) showing why zero-energy
 subtraction is necessary. In the abstract `LocalDisk` and `BM4` framework
@@ -123,9 +125,14 @@ subarea ground-energy excess $G = o(r^2)$,
 [`square_concentration`](Challenge.lean#L812) proves a cubic exponential upper
 tail $2 e^{-c r^3}$ ($c > 0$) for box-charge deviations outside the open
 interval $(P_-'(0) - \delta, P_+'(0) + \delta)$ (including endpoints), and
-[`additive_plateau`](Challenge.lean#L626) shows that penalizing any finite
-family of exact Hermitian constraints summing to a centered charge opens a
-neutral ground-space plateau.
+[`additive_plateau`](Challenge.lean#L626) shows that for any finite matrix $H$
+whose real quadratic form $\mathrm{Re}\langle x, H x \rangle$ is nonnegative
+with a unit zero eigenvector $\psi$, penalizing any finite family of Hermitian
+constraints $A_j$ annihilating $\psi$ and summing to $N$ produces a neutral
+plateau for the real quadratic form $\mathrm{Re}\langle x, L x \rangle$ of
+$L = H + \varepsilon \sum_j \lvert A_j \rvert - t N$ across
+$\lvert t \rvert < \varepsilon$ (giving a spectral ground-space plateau when
+$H$ is Hermitian).
 
 **3. Density-only imaginary-time criteria and moving energy windows.** Let
 $C(p, t) = \int e^{-t E}\thinspace dS_p(E)$ be the inelastic imaginary-time
@@ -153,8 +160,10 @@ $$
 \lim_{t \to \infty} A_2(t) = \sigma \ \text{and}\ \lim_{t \to \infty} A_3(t) = \sigma,
 $$
 
-while [`single_ratio_counterexample`](Challenge.lean#L859) proves at the level
-of optical measures that a single dilation $a = 2$ cannot detect convergence.
+while [`single_ratio_counterexample`](Challenge.lean#L859) constructs a dyadic
+atomic optical measure (without asserting a lattice Hamiltonian realization)
+whose optical pulse ratio at dilation $a = 2$ converges to $1/\log 2$ while its
+dilation $a = 3$ optical pulse ratio and Matsubara slope fail to converge.
 Two discrete-time criteria require no continuous time variable: for fixed
 spacing $\Delta > 0$ and eventually positive $p_n$ with $n p_n \to 0$, the
 single adjacent-difference sequence
@@ -184,13 +193,19 @@ real frequency.
 
 **4. Positive path laws and inverse-square block anticorrelations.** When a
 sequence of models is accompanied by stationary square-integrable positive path
-laws whose centered characteristic functions match the finite-box
-Peierls-twisted evolution near zero twist ([`PathBox`](Challenge.lean#L303) or
-[`PulsedSquare`](Challenge.lean#L396)), [`peierls_paths`](Challenge.lean#L725)
-derives $j(\lbrace 0 \rbrace) = 0$, $D = K - X_j \ge 0$, where
-$X_j = 2 \int E^{-1}\thinspace dj(E)$, the optical representation, the limiting
-variance per volume $W(n\Delta)$, and the disjoint block covariance per volume
-at fixed block length $\Delta > 0$ and lag $k \ge 1$:
+laws whose centered cosine expectations
+$\mathbb{E}[\cos(\theta(X_n - X_0 - \mathbb{E}[X_n - X_0]))]$ match the real
+part $\mathrm{Re}\langle \psi, e^{-n\Delta H(\theta)} \psi \rangle$ of a
+finite-box Peierls-twisted matrix exponential near $\theta = 0$
+([`PathBox`](Challenge.lean#L303) or [`PulsedSquare`](Challenge.lean#L396); in
+abstract `PathBox`, the untwisted sum and first twist derivative `jumpJ` are
+required to be Hermitian while Hermiticity of `tiltedH` at $\theta \ne 0$ is an
+additional condition for a Hermitian twisted-Hamiltonian interpretation,
+satisfied automatically by `fieldH` in `PulsedSquare`),
+[`peierls_paths`](Challenge.lean#L725) derives $j(\lbrace 0 \rbrace) = 0$,
+$D = K - X_j \ge 0$, where $X_j = 2 \int E^{-1}\thinspace dj(E)$, the optical
+representation, the limiting variance per volume $W(n\Delta)$, and the disjoint
+block covariance per volume at fixed block length $\Delta > 0$ and lag $k \ge 1$:
 
 $$
 c_k = -\frac{1}{\pi} \int e^{-(k - 1)\Delta E} \bigl(1 - e^{-\Delta E}\bigr)^2 \frac{d\lambda(E)}{E}.
@@ -280,13 +295,13 @@ and $X_B = X_{S_B}$, $M_B = m_1(S_B)$ for a probe spectrum $S_B$.
 | [`spectral_rules`](Challenge.lean#L518) | Proves the frequency sum rule $\int_0^\infty \chi_s(i\nu)\thinspace d\nu = \pi S_0(s)$, Ward bounds and monotonicity, the high-energy static bound $X_{\ge b}(s) \le p^2(b^{-2} + \nu^{-2}) Y_\nu(p)$, and the static Cauchy–Schwarz inequality $4 S_0(s)^2 \le p^2 Y_\nu(p)(X_s + m_1(s)/\nu^2)$. | [Solution](Solution.lean#L157) |
 | [`finite_momentum`](Challenge.lean#L535) | From `LocalDisk` and an optical upper bound, bounds $\lvert F_\nu(p) \rvert \le K \nu \ell_\nu^2$ and $\lvert F_\nu(p) - F_\nu(0) \rvert \le K p^2 \ell_\nu^4 / \nu$ on $\lvert p \rvert \le a\nu$. | [Solution](Solution.lean#L178) |
 | [`density_pinch`](Challenge.lean#L543) | Under `Densities`, `LocalDisk`, and `BM4 μ 0`, proves $Y_\nu(p) \to F_\nu(0) > 0$, $\liminf m_1(S_p)/p^2 \ge F_\nu(0)$, and $\liminf S(p)/(p^2 \log(1/p)) \ge \sigma_-/\pi$ in `EReal`. | [Solution](Solution.lean#L187) |
-| [`static_pinch`](Challenge.lean#L550) | Bounds $X_{\ge b}(S_p) \le K (p^3 \ell_p^2 / b^2 + p / \ell_p^2)$ and forces at least half of any positive static weight below $b(p) \gg p^{3/2} \ell_p$. | [Solution](Solution.lean#L197) |
+| [`static_pinch`](Challenge.lean#L550) | Bounds $X_{\ge b}(S_p) \le K (p^3 \ell_p^2 / b^2 + p / \ell_p^2)$ and shows that whenever $b(p)/(p^{3/2}\ell_p) \to \infty$, the high-energy part $X_{\ge b(p)}(S_p) \to 0$ in absolute terms, yielding the eventual lower bound $2 \int_{(0, b(p))} E^{-1}\thinspace dS_p(E) \ge c/2$ whenever $E^{-1}$ is $S_p$-integrable and $X_{S_p} \ge c > 0$ eventually as $p \downarrow 0$. | [Solution](Solution.lean#L197) |
 | [`susceptibility_scale`](Challenge.lean#L765) | Concentrates the extended static susceptibility `extX` below $B p^{3/2} \ell_p$ to any tolerance $\varepsilon > 0$, including when total static response is $\infty$. | [Solution](Solution.lean#L480) |
 | [`dynamic_exponent`](Challenge.lean#L602) | Proves $z = 2$ for two-path scaling $\chi(p, i p^{d_j}) \sim X \Phi(p^{d_j}/(b p^z))$ with $0 < d_1 < d_2 < \min(1, z)$, and fixes $y \Phi(y) \to \sigma / (b X)$ when the slope converges. | [Solution](Solution.lean#L265) |
-| [`commutator`](Challenge.lean#L523) | Proves the weighted Cauchy–Schwarz inequality bounding the squared positive-energy projected overlap by $p^2 Y_\nu(p)(X_B + M_B/\nu^2)$ and separates the elastic projection. | [Solution](Solution.lean#L164) |
+| [`commutator`](Challenge.lean#L523) | For admissible inelastic spectra (`Inelastic`, with finite total weights and finite first energy moments) and integrable $E^{-1}$ on $S_B$, bounds the squared positive-energy projected overlap by $p^2 Y_\nu(p)(X_B + M_B/\nu^2)$ and separates the elastic projection. | [Solution](Solution.lean#L164) |
 | [`matrix_commutator`](Challenge.lean#L658) | Expresses the finite-volume Hermitian commutator bound after subtracting the full zero-energy eigenspace projection $2 i\thinspace \mathrm{Im}\langle A\psi, P_0 B\psi \rangle$ (where $P_0$ projects onto $\ker H$). | [Solution](Solution.lean#L345) |
 | [`elastic_counterexample`](Challenge.lean#L532) | Exhibits a zero-energy spectral pair with vanishing positive-energy spectra and nonzero full commutator overlap $2$. | [Solution](Solution.lean#L174) |
-| [`probe_pinch`](Challenge.lean#L559) | Under `LocalDisk` and `BM4 μ 0`, forces $X_B + M_B/\nu^2 \ge d / (\nu \ell_\nu^2)$ on $0 < p \le b\nu$ whenever $X_B < \infty$ and the projected overlap is at least $c p$ ($c > 0$). | [Solution](Solution.lean#L211) |
+| [`probe_pinch`](Challenge.lean#L559) | Under `LocalDisk` and `BM4 μ 0`, forces $X_B + M_B/\nu^2 \ge d / (\nu \ell_\nu^2)$ on $0 < p \le b\nu$ whenever $S_B$ is an admissible inelastic spectrum (finite total weight and finite first energy moment $M_B < \infty$) with integrable $E^{-1}$ ($X_B < \infty$) and the projected overlap is at least $c p$ ($c > 0$). | [Solution](Solution.lean#L211) |
 
 ### Density-only transport criteria and logarithm-free estimates
 
@@ -313,7 +328,7 @@ and $X_B = X_{S_B}$, $M_B = m_1(S_B)$ for a probe spectrum $S_B$.
 | [`hard_window_limit`](Challenge.lean#L944) | Under slope convergence to $\sigma$, proves $(t p(t)^2)^{-1} X_{\ge u/t}(S_{p(t)}) \to 2\sigma/(\pi u)$ for every $u > 0$. | [Solution](Solution.lean#L694) |
 | [`hard_no_log`](Challenge.lean#L949) | Under `SquareLimit` and `UpperAt`, proves $X_{\ge b}(S_p) \le B(p^2/b + p^3/b^2)$ for all $b > 0$ and vanishing whenever $b(p)/p^{3/2} \to \infty$. | [Solution](Solution.lean#L700) |
 | [`susceptibility_no_log`](Challenge.lean#L957) | Concentrates the extended static susceptibility below $B p^{3/2}$ (with no logarithmic factor) to any fixed tolerance $\varepsilon > 0$ under `SquareLimit` and `UpperAt`. | [Solution](Solution.lean#L709) |
-| [`commutator_no_log`](Challenge.lean#L967) | Strengthens the projected probe bound under `SquareLimit` and `UpperAt` to $X_B + M_B/\nu^2 \ge d / (\nu + p)$ for every $\nu > 0$ at small $p$ whenever $X_B < \infty$ and the projected overlap is at least $c p$ ($c > 0$). | [Solution](Solution.lean#L720) |
+| [`commutator_no_log`](Challenge.lean#L967) | Strengthens the projected probe bound under `SquareLimit` and `UpperAt` to $X_B + M_B/\nu^2 \ge d / (\nu + p)$ for every $\nu > 0$ at small $p$ whenever $S_B$ is an admissible inelastic spectrum (finite total weight and finite first energy moment $M_B < \infty$) with integrable $E^{-1}$ ($X_B < \infty$) and the projected overlap is at least $c p$ ($c > 0$). | [Solution](Solution.lean#L720) |
 | [`integrated_weight`](Challenge.lean#L975) | Compares the high-energy density weight $S_p([r, \infty))/p^2$ with $W(1/r)/2$ up to $O(1)$, uniformly across $0 < p \le r$. | [Solution](Solution.lean#L729) |
 | [`integrated_weight_limit`](Challenge.lean#L981) | Under slope convergence to $\sigma$, proves $S_{p(r)}([r, \infty))/(p(r)^2 \log(1/r)) \to \sigma/\pi$ for any path with $0 < p(r) \le r$. | [Solution](Solution.lean#L736) |
 
@@ -324,15 +339,15 @@ and $X_B = X_{S_B}$, $M_B = m_1(S_B)$ for a probe spectrum $S_B$.
 | [`coexistence_tails`](Challenge.lean#L609) | Proves a $2 e^{-c r^3}$ upper tail outside $(l - \delta, u + \delta)$ from `SeparatedBoxes`, `Layers`, and one-sided pressure derivatives $l, u$. | [Solution](Solution.lean#L278) |
 | [`charge_concentration`](Challenge.lean#L618) | Specializes `coexistence_tails` to differentiable pressure with $l = u = P'(0)$. | [Solution](Solution.lean#L288) |
 | [`square_concentration`](Challenge.lean#L812) | Supplies the geometric layer and separation bounds for square-torus `CellTerms` ($d \ge 1$) with ground-energy lower bound $H \ge -G$, $G = o(r^2)$, and isolated-square pressure limits. | [Solution](Solution.lean#L539) |
-| [`additive_plateau`](Challenge.lean#L626) | Proves that for $H \ge 0$ and Hermitian constraints $A_j$ annihilating a unit zero eigenvector $\psi$ and summing to $N$, the penalized Hamiltonian $H + \varepsilon \sum_j \lvert A_j \rvert - t N$ has a neutral ground-space plateau on $\lvert t \rvert < \varepsilon$. | [Solution](Solution.lean#L297) |
+| [`additive_plateau`](Challenge.lean#L626) | For any matrix $H$ with $\mathrm{Re}\langle x, H x \rangle \ge 0$ and unit zero eigenvector $\psi$, and Hermitian constraints $A_j$ annihilating $\psi$ and summing to $N$, proves a neutral plateau for the real quadratic form $\mathrm{Re}\langle x, L x \rangle$ of $L = H + \varepsilon \sum_j \lvert A_j \rvert - t N$ on $\lvert t \rvert < \varepsilon$ (giving a spectral ground-space plateau when $H$ is Hermitian). | [Solution](Solution.lean#L297) |
 
 ### Positive path laws, block covariances, and mixing exclusions
 
 | Theorem in `Challenge.lean` | Summary | Proof |
 | --- | --- | --- |
 | [`pulse_variance`](Challenge.lean#L483) | Identifies interval variances with $W(n\Delta)$ and block covariances with `corr μ D Δ` for a stationary process matching the pulse curvature. | [Solution](Solution.lean#L111) |
-| [`thermodynamic_covariance`](Challenge.lean#L490) | Passes variance and block-covariance limits through varying finite-volume probability spaces from fixed-block-count curvature convergence. | [Solution](Solution.lean#L119) |
-| [`peierls_paths`](Challenge.lean#L725) | Derives $j(\lbrace 0 \rbrace) = 0$, $D = K - X_j \ge 0$, optical representation, and variance/covariance limits from finite-volume `PathBox` laws. | [Solution](Solution.lean#L428) |
+| [`thermodynamic_covariance`](Challenge.lean#L490) | Passes variance and block-covariance limits across varying probability spaces normalized by an arbitrary real sequence $V_j$ from fixed-block-count curvature convergence (yielding per-volume thermodynamic limits when $V_j > 0$ eventually, as in `peierls_paths` and `square_paths`). | [Solution](Solution.lean#L119) |
+| [`peierls_paths`](Challenge.lean#L725) | From finite-volume `PathBox` laws matching centered cosine expectations to $\mathrm{Re}\langle \psi, e^{-n\Delta\thinspace \mathrm{tiltedH}(\theta)} \psi \rangle$ near $\theta = 0$ (without assuming Hermiticity of `tiltedH` at $\theta \ne 0$), derives $j(\lbrace 0 \rbrace) = 0$, $D = K - X_j \ge 0$, optical representation, and per-volume variance/covariance limits. | [Solution](Solution.lean#L428) |
 | [`square_paths`](Challenge.lean#L826) | Combines `PulsedSquare` with two-sided Matsubara bounds on one sequence of tori to derive `SquareLimit`, $D = 0$, and inverse-square covariance bounds and limits. | [Solution](Solution.lean#L554) |
 | [`anticorrelation`](Challenge.lean#L499) | Proves $c_k \le 0$ for all $k \ge 1$, the variance expansion $W(n\Delta) = n c_0 + 2 \sum_{i=0}^{n-1} (n - i - 1) c_{i+1}$, and the sum rule $c_0 + 2 \sum_{k \ge 1} c_k = D\Delta$. | [Solution](Solution.lean#L129) |
 | [`first_moment`](Challenge.lean#L503) | Shows that nonnegative disjoint covariances force linear $W(n\Delta)$, and a finite absolute first moment $\sum k \lvert c_k \rvert < \infty$ bounds $\lvert W(n\Delta) - n D\Delta \rvert$ uniformly. | [Solution](Solution.lean#L135) |
