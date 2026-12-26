@@ -1,20 +1,20 @@
-Started 2026-12-25T16:40:48.950507Z
-Package: 157 files, 1045550 bytes. Lean: 136 files, maximum 982 lines.
-Challenge: 982 lines, 75809 bytes. 81 statement slots, none in proof files.
+Started 2026-12-26T09:33:45.822140Z
+Package: 157 files, 1046399 bytes. Lean: 136 files, maximum 982 lines.
+Challenge: 982 lines, 75839 bytes. 81 statement slots, none in proof files.
 Solution: 132 modules, all reachable from Solution.
-Lean SHA256   a64be7446b161a5048e38a0ebeba856dfe9de09f36d796d0e0f17f2ac0f231f2
-Inputs SHA256 da4d19da085bdb469bc8be14414deed4f16c351e26daf816c8376ed8347d7814
+Lean SHA256   f4b3ca68958c03265f4959606f98836bdf6222a4cb2eb215671f1bbba0ab9899
+Inputs SHA256 591d8aecda64ec2e6e9bb007a87cb46c7e6cdd51b4d29453adc15dbcf64d5d98
 Up to 2 worker(s), one thread per Lean worker, PYTHONHASHSEED=0.
 Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
 Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
 All 9 pinned dependency trees clean. Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842.
 Starting cached Mathlib preflight
 All targets up-to-date (18249 jobs).
-Completed cached Mathlib preflight in 20.15 s
-Build directory: .lake/verify-gvgxp8kb
+Completed cached Mathlib preflight in 23.16 s
+Build directory: .lake/verify-05e_1frd
 Preserved previous local artifacts outside the build path.
 Starting Challenge
-⚠ [18250/18252] Built Challenge (7.6s)
+⚠ [18250/18252] Built Challenge (15s)
 warning: Challenge.lean:424:8: declaration uses `sorry`
 warning: Challenge.lean:427:8: declaration uses `sorry`
 warning: Challenge.lean:430:8: declaration uses `sorry`
@@ -97,142 +97,142 @@ warning: Challenge.lean:961:8: declaration uses `sorry`
 warning: Challenge.lean:967:8: declaration uses `sorry`
 warning: Challenge.lean:972:8: declaration uses `sorry`
 Build completed successfully (18252 jobs).
-Completed Challenge in 15.60 s
+Completed Challenge in 23.05 s
 Starting Solution
-✔ [18249/18307] Built Pinch.Defs (5.6s)
-✔ [18251/18351] Built Pinch.Barrier (5.7s)
-✔ [18253/18351] Built Pinch.Evolution (3.6s)
-✔ [18255/18351] Built Pinch.Basic (4.1s)
-✔ [18257/18351] Built Pinch.Compactness (3.4s)
-✔ [18259/18351] Built Pinch.Range (3.6s)
-✔ [18260/18375] Built Pinch.UV (3.5s)
-✔ [18263/18377] Built Pinch.Dyadic (4.5s)
-✔ [18265/18407] Built Pinch.Vertex (3.7s)
-✔ [18267/18419] Built Pinch.Atom (3.8s)
-✔ [18269/18419] Built Pinch.Square (3.6s)
-✔ [18270/18421] Built Pinch.Drude (3.8s)
-✔ [18273/18421] Built Pinch.Resolvent (4.3s)
-✔ [18274/18421] Built Pinch.Wave (3.4s)
-✔ [18276/18427] Built Pinch.Tensor (3.3s)
-✔ [18279/18427] Built Pinch.Shells (4.3s)
-✔ [18281/18427] Built Pinch.CellNorm (3.4s)
-✔ [18283/18437] Built Pinch.Weak (4.4s)
-✔ [18285/18445] Built Pinch.CellLR (3.5s)
-✔ [18287/18445] Built Pinch.Layer (4.2s)
-✔ [18289/18445] Built Pinch.Depth (4.6s)
-✔ [18291/18445] Built Pinch.CellSupport (2.0s)
-✔ [18292/18451] Built Pinch.Fourier (3.5s)
-✔ [18294/18451] Built Pinch.Spectral (3.6s)
-✔ [18297/18451] Built Pinch.LayerSums (3.8s)
-✔ [18298/18451] Built Pinch.Band (3.0s)
-✔ [18300/18451] Built Pinch.Local (3.6s)
-✔ [18302/18451] Built Pinch.Pulse (3.9s)
-✔ [18305/18451] Built Pinch.Active (3.5s)
-✔ [18306/18451] Built Pinch.Cauchy (3.8s)
-✔ [18307/18451] Built Pinch.Kubo (3.6s)
-✔ [18309/18451] Built Pinch.Discrete (3.7s)
-✔ [18310/18451] Built Pinch.Retarded (3.6s)
-✔ [18311/18451] Built Pinch.Bootstrap (3.7s)
-✔ [18313/18451] Built Pinch.Worldline (3.6s)
-✔ [18319/18451] Built Pinch.Cutoff (4.2s)
-✔ [18320/18451] Built Pinch.BoxLayers (3.6s)
-✔ [18322/18451] Built Pinch.Probe (3.8s)
-✔ [18323/18451] Built Pinch.PureAtoms (3.5s)
-✔ [18324/18451] Built Pinch.Cone (4.2s)
-✔ [18325/18451] Built Pinch.Frequency (3.7s)
-✔ [18328/18451] Built Pinch.Winding (3.8s)
-✔ [18333/18451] Built Pinch.Moment (3.9s)
-✔ [18334/18451] Built Pinch.Log (4.4s)
-✔ [18336/18451] Built Pinch.CutTensor (3.1s)
-✔ [18337/18451] Built Pinch.Lines (3.5s)
-✔ [18340/18451] Built Pinch.BoxKernel (4.2s)
-✔ [18343/18451] Built Pinch.Tail (3.6s)
-✔ [18344/18451] Built Pinch.RandomPhase (6.8s)
-✔ [18345/18451] Built Pinch.Structure (4.3s)
-✔ [18347/18451] Built Pinch.Dini (4.6s)
-✔ [18348/18453] Built Pinch.Endpoint (4.6s)
-✔ [18353/18453] Built Pinch.Ward (3.8s)
-✔ [18354/18453] Built Pinch.Sum (4.3s)
-✔ [18355/18453] Built Pinch.Process (3.3s)
-✔ [18358/18453] Built Pinch.Scaling (3.6s)
-✔ [18360/18453] Built Pinch.Static (3.9s)
-✔ [18363/18453] Built Pinch.Commutator (3.6s)
-✔ [18365/18453] Built Pinch.WeightedBarrier (4.5s)
-✔ [18366/18453] Built Pinch.Bulk (3.3s)
-✔ [18368/18453] Built Pinch.Dynamic (3.4s)
-✔ [18371/18453] Built Pinch.Soft (3.4s)
-✔ [18373/18453] Built Pinch.Exclusion (3.5s)
-✔ [18375/18475] Built Pinch.Moves (3.7s)
-✔ [18377/18475] Built Pinch.Tilt (4.0s)
-✔ [18378/18475] Built Pinch.AllLag (3.3s)
-✔ [18381/18493] Built Pinch.Markov (3.4s)
-✔ [18382/18493] Built Pinch.Characteristic (3.6s)
-✔ [18385/18495] Built Pinch.Taper (3.8s)
-✔ [18387/18495] Built Pinch.Thermodynamic (3.9s)
-✔ [18390/18514] Built Pinch.UnitForms (3.9s)
-✔ [18392/18514] Built Pinch.Chernoff (3.1s)
-✔ [18394/18514] Built Pinch.Pressure (3.1s)
-✔ [18396/18514] Built Pinch.CutBox (2.9s)
-✔ [18398/18514] Built Pinch.Smooth (3.6s)
-✔ [18400/18514] Built Pinch.Penalty (3.2s)
-✔ [18402/18514] Built Pinch.MatrixProbe (3.6s)
-✔ [18404/18514] Built Pinch.EnergyFloor (3.5s)
-✔ [18406/18514] Built Pinch.Partition (3.5s)
-✔ [18408/18514] Built Pinch.Lehmann (3.7s)
-✔ [18410/18514] Built Pinch.Separate (3.5s)
-✔ [18412/18514] Built Pinch.Laplace (3.5s)
-✔ [18414/18514] Built Pinch.GroundCut (3.0s)
-✔ [18416/18514] Built Pinch.State (3.9s)
-✔ [18418/18514] Built Pinch.Pair (3.1s)
-✔ [18420/18514] Built Pinch.Support (3.4s)
-✔ [18422/18514] Built Pinch.Contact (3.7s)
-✔ [18424/18514] Built Pinch.Duhamel (5.6s)
-✔ [18426/18514] Built Pinch.CellPlanar (4.1s)
-✔ [18428/18514] Built Pinch.Peierls (3.8s)
-✔ [18430/18514] Built Pinch.Window (3.0s)
-✔ [18432/18514] Built Pinch.Difference (3.9s)
-✔ [18433/18514] Built Pinch.Planar (3.7s)
-✔ [18436/18514] Built Pinch.Passivity (3.0s)
-✔ [18437/18514] Built Pinch.Transition (3.6s)
-✔ [18440/18514] Built Pinch.Grid (3.6s)
-✔ [18442/18514] Built Pinch.PathBox (3.6s)
-✔ [18444/18514] Built Pinch.Torus (3.9s)
-✔ [18446/18514] Built Pinch.Channels (3.9s)
-✔ [18448/18514] Built Pinch.Closed (3.6s)
-✔ [18450/18514] Built Pinch.NoElastic (3.5s)
-✔ [18451/18514] Built Pinch.CellSpectral (3.7s)
-✔ [18454/18514] Built Pinch.WindowWard (3.7s)
-✔ [18456/18514] Built Pinch.SquareLimit (3.4s)
-✔ [18458/18514] Built Pinch.ShortTime (3.9s)
-✔ [18460/18514] Built Pinch.PulsedSquare (3.7s)
-✔ [18462/18514] Built Pinch.CutBoxResponse (3.4s)
-✔ [18464/18514] Built Pinch.Continuum (2.9s)
-✔ [18466/18514] Built Pinch.Comparison (3.3s)
-✔ [18468/18514] Built Pinch.Increment (3.5s)
-✔ [18470/18514] Built Pinch.Propagation (3.6s)
-✔ [18472/18514] Built Pinch.Probes (3.0s)
-✔ [18474/18514] Built Pinch.HardScale (3.3s)
-✔ [18476/18514] Built Pinch.Sampling (4.0s)
-✔ [18478/18514] Built Pinch.SharpStatic (3.6s)
-✔ [18480/18514] Built Pinch.TimeFilters (3.6s)
-✔ [18482/18514] Built Pinch.MovingTest (2.0s)
-✔ [18484/18514] Built Pinch.HeatTransform (3.5s)
-✔ [18486/18514] Built Pinch.Thresholds (3.6s)
-✔ [18488/18514] Built Pinch.HeatRate (3.4s)
-✔ [18490/18514] Built Pinch.Ballistic (5.3s)
-✔ [18492/18514] Built Pinch.EnergyWindows (4.4s)
-✔ [18494/18514] Built Pinch.TimeSlope (3.4s)
-✔ [18496/18514] Built Pinch.TwoDilations (3.7s)
-✔ [18498/18514] Built Pinch.DensityCriterion (2.9s)
-✔ [18500/18514] Built Pinch.DyadTime (3.6s)
-✔ [18502/18514] Built Pinch.TimeMesh (4.4s)
-✔ [18504/18514] Built Pinch.Adjacent (3.4s)
-✔ [18506/18514] Built Pinch.Observables (3.7s)
-✔ [18508/18514] Built Pinch.FineGrid (3.9s)
-✔ [18510/18514] Built Pinch.GridRatios (3.6s)
-✔ [18512/18514] Built Solution (4.1s)
+✔ [18249/18307] Built Pinch.Defs (10s)
+✔ [18251/18343] Built Pinch.Barrier (10s)
+✔ [18253/18351] Built Pinch.Evolution (5.2s)
+✔ [18254/18351] Built Pinch.Basic (5.6s)
+✔ [18257/18351] Built Pinch.Compactness (6.4s)
+✔ [18258/18351] Built Pinch.Range (6.3s)
+✔ [18259/18375] Built Pinch.UV (24s)
+✔ [18263/18377] Built Pinch.Dyadic (24s)
+✔ [18265/18389] Built Pinch.Atom (7.7s)
+✔ [18267/18389] Built Pinch.Vertex (8.3s)
+✔ [18268/18407] Built Pinch.Drude (6.0s)
+✔ [18271/18421] Built Pinch.Resolvent (8.7s)
+✔ [18273/18427] Built Pinch.Square (23s)
+✔ [18275/18427] Built Pinch.Weak (24s)
+✔ [18276/18427] Built Pinch.Wave (9.0s)
+✔ [18278/18427] Built Pinch.Shells (7.8s)
+✔ [18281/18427] Built Pinch.Tensor (9.1s)
+✔ [18283/18437] Built Pinch.Layer (9.0s)
+✔ [18285/18437] Built Pinch.CellNorm (9.9s)
+✔ [18286/18437] Built Pinch.Spectral (9.3s)
+✔ [18287/18445] Built Pinch.Band (8.7s)
+✔ [18289/18445] Built Pinch.Fourier (9.1s)
+✔ [18292/18445] Built Pinch.CellLR (8.8s)
+✔ [18293/18445] Built Pinch.Depth (10s)
+✔ [18294/18445] Built Pinch.Cauchy (18s)
+✔ [18295/18445] Built Pinch.Local (20s)
+✔ [18299/18451] Built Pinch.Kubo (12s)
+✔ [18303/18451] Built Pinch.Discrete (12s)
+✔ [18304/18451] Built Pinch.CellSupport (4.0s)
+✔ [18305/18451] Built Pinch.Pulse (7.4s)
+✔ [18306/18451] Built Pinch.LayerSums (6.8s)
+✔ [18307/18451] Built Pinch.Probe (4.6s)
+✔ [18311/18451] Built Pinch.Retarded (4.7s)
+✔ [18315/18451] Built Pinch.Bootstrap (5.0s)
+✔ [18316/18451] Built Pinch.PureAtoms (4.0s)
+✔ [18317/18451] Built Pinch.Worldline (6.1s)
+✔ [18318/18451] Built Pinch.Active (5.0s)
+✔ [18319/18451] Built Pinch.Cutoff (6.9s)
+✔ [18323/18451] Built Pinch.Lines (4.6s)
+✔ [18327/18451] Built Pinch.Cone (5.0s)
+✔ [18328/18451] Built Pinch.Frequency (5.1s)
+✔ [18329/18451] Built Pinch.Winding (5.5s)
+✔ [18330/18451] Built Pinch.BoxLayers (6.4s)
+✔ [18331/18451] Built Pinch.Moment (7.7s)
+✔ [18334/18451] Built Pinch.Ward (6.7s)
+✔ [18339/18451] Built Pinch.Log (7.9s)
+✔ [18340/18451] Built Pinch.BoxKernel (4.9s)
+✔ [18341/18451] Built Pinch.RandomPhase (8.2s)
+✔ [18342/18451] Built Pinch.CutTensor (4.4s)
+✔ [18344/18451] Built Pinch.Tail (5.3s)
+✔ [18345/18451] Built Pinch.Commutator (5.1s)
+✔ [18350/18451] Built Pinch.Structure (4.0s)
+✔ [18351/18451] Built Pinch.Dini (5.5s)
+✔ [18355/18451] Built Pinch.Process (4.6s)
+✔ [18356/18451] Built Pinch.Endpoint (5.6s)
+✔ [18358/18451] Built Pinch.Tilt (4.7s)
+✔ [18360/18453] Built Pinch.Moves (4.4s)
+✔ [18362/18453] Built Pinch.Scaling (5.5s)
+✔ [18363/18453] Built Pinch.Sum (6.4s)
+✔ [18367/18453] Built Pinch.Static (4.9s)
+✔ [18368/18453] Built Pinch.Chernoff (4.6s)
+✔ [18370/18453] Built Pinch.Thermodynamic (5.4s)
+✔ [18373/18453] Built Pinch.WeightedBarrier (6.3s)
+✔ [18374/18453] Built Pinch.Bulk (4.5s)
+✔ [18376/18453] Built Pinch.Dynamic (4.0s)
+✔ [18378/18453] Built Pinch.Exclusion (4.0s)
+✔ [18381/18453] Built Pinch.Soft (5.0s)
+✔ [18383/18453] Built Pinch.Markov (4.1s)
+✔ [18384/18453] Built Pinch.Pressure (4.5s)
+✔ [18386/18493] Built Pinch.AllLag (4.2s)
+✔ [18389/18493] Built Pinch.Characteristic (4.3s)
+✔ [18390/18495] Built Pinch.CutBox (4.1s)
+✔ [18393/18495] Built Pinch.Taper (4.8s)
+✔ [18396/18514] Built Pinch.UnitForms (4.0s)
+✔ [18398/18514] Built Pinch.Smooth (5.4s)
+✔ [18400/18514] Built Pinch.Penalty (4.0s)
+✔ [18402/18514] Built Pinch.MatrixProbe (4.9s)
+✔ [18404/18514] Built Pinch.EnergyFloor (4.8s)
+✔ [18406/18514] Built Pinch.Partition (4.5s)
+✔ [18408/18514] Built Pinch.Lehmann (4.6s)
+✔ [18410/18514] Built Pinch.Separate (4.2s)
+✔ [18412/18514] Built Pinch.Laplace (4.3s)
+✔ [18414/18514] Built Pinch.GroundCut (4.3s)
+✔ [18416/18514] Built Pinch.State (4.2s)
+✔ [18418/18514] Built Pinch.Pair (4.3s)
+✔ [18420/18514] Built Pinch.Support (4.4s)
+✔ [18422/18514] Built Pinch.Contact (5.1s)
+✔ [18424/18514] Built Pinch.Duhamel (6.9s)
+✔ [18426/18514] Built Pinch.CellPlanar (6.0s)
+✔ [18428/18514] Built Pinch.Peierls (6.3s)
+✔ [18430/18514] Built Pinch.Window (5.0s)
+✔ [18432/18514] Built Pinch.Difference (5.3s)
+✔ [18433/18514] Built Pinch.Planar (4.7s)
+✔ [18436/18514] Built Pinch.Passivity (7.3s)
+✔ [18437/18514] Built Pinch.Transition (6.8s)
+✔ [18440/18514] Built Pinch.Grid (7.0s)
+✔ [18442/18514] Built Pinch.PathBox (8.9s)
+✔ [18444/18514] Built Pinch.Torus (9.5s)
+✔ [18446/18514] Built Pinch.Channels (11s)
+✔ [18448/18514] Built Pinch.Closed (10s)
+✔ [18450/18514] Built Pinch.NoElastic (5.4s)
+✔ [18451/18514] Built Pinch.CellSpectral (5.5s)
+✔ [18454/18514] Built Pinch.WindowWard (5.3s)
+✔ [18456/18514] Built Pinch.SquareLimit (4.3s)
+✔ [18458/18514] Built Pinch.ShortTime (4.9s)
+✔ [18460/18514] Built Pinch.PulsedSquare (4.8s)
+✔ [18462/18514] Built Pinch.CutBoxResponse (5.2s)
+✔ [18464/18514] Built Pinch.Continuum (3.9s)
+✔ [18466/18514] Built Pinch.Comparison (4.3s)
+✔ [18468/18514] Built Pinch.Increment (4.8s)
+✔ [18470/18514] Built Pinch.Propagation (5.2s)
+✔ [18472/18514] Built Pinch.Probes (4.2s)
+✔ [18474/18514] Built Pinch.HardScale (4.4s)
+✔ [18476/18514] Built Pinch.Sampling (5.3s)
+✔ [18478/18514] Built Pinch.SharpStatic (5.1s)
+✔ [18480/18514] Built Pinch.TimeFilters (5.0s)
+✔ [18482/18514] Built Pinch.MovingTest (4.1s)
+✔ [18484/18514] Built Pinch.HeatTransform (10s)
+✔ [18486/18514] Built Pinch.Thresholds (10s)
+✔ [18488/18514] Built Pinch.HeatRate (4.1s)
+✔ [18490/18514] Built Pinch.Ballistic (6.3s)
+✔ [18492/18514] Built Pinch.EnergyWindows (5.8s)
+✔ [18494/18514] Built Pinch.TimeSlope (4.0s)
+✔ [18496/18514] Built Pinch.TwoDilations (4.4s)
+✔ [18498/18514] Built Pinch.DensityCriterion (3.5s)
+✔ [18500/18514] Built Pinch.DyadTime (4.7s)
+✔ [18502/18514] Built Pinch.TimeMesh (5.4s)
+✔ [18504/18514] Built Pinch.Adjacent (3.0s)
+✔ [18506/18514] Built Pinch.Observables (4.6s)
+✔ [18508/18514] Built Pinch.FineGrid (4.7s)
+✔ [18510/18514] Built Pinch.GridRatios (3.7s)
+✔ [18512/18514] Built Solution (5.2s)
 Build completed successfully (18514 jobs).
-Completed Solution in 289.36 s
+Completed Solution in 491.73 s
 --- Axioms.lean ---
 'Pinch.regular_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Pinch.optical_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -315,7 +315,7 @@ Completed Solution in 289.36 s
 'Pinch.integrated_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Pinch.integrated_weight_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Pinch.sampled_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
---- .lake/verify-gvgxp8kb/Restated.lean ---
+--- .lake/verify-05e_1frd/Restated.lean ---
 'Restated.regular_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Restated.optical_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Restated.relative_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -416,29 +416,29 @@ Challenge model checked 116 entries (116 distinct names), including 7 theorem an
 109 model declarations match, including their definition bodies.
 Verified types and dependencies for all 81 comparison targets.
 Local interface check only. No export or kernel replay.
-Completed module, declaration and interface audit in 20.12 s
-Package: 157 files, 1045550 bytes. Lean: 136 files, maximum 982 lines.
-Challenge: 982 lines, 75809 bytes. 81 statement slots, none in proof files.
+Completed module, declaration and interface audit in 127.08 s
+Package: 157 files, 1046399 bytes. Lean: 136 files, maximum 982 lines.
+Challenge: 982 lines, 75839 bytes. 81 statement slots, none in proof files.
 Solution: 132 modules, all reachable from Solution.
-Lean SHA256   a64be7446b161a5048e38a0ebeba856dfe9de09f36d796d0e0f17f2ac0f231f2
-Inputs SHA256 da4d19da085bdb469bc8be14414deed4f16c351e26daf816c8376ed8347d7814
-All local Lean checks passed in 362.81 s.
-      362.96 real       316.33 user       195.25 sys
-          5881856000  maximum resident set size
+Lean SHA256   f4b3ca68958c03265f4959606f98836bdf6222a4cb2eb215671f1bbba0ab9899
+Inputs SHA256 591d8aecda64ec2e6e9bb007a87cb46c7e6cdd51b4d29453adc15dbcf64d5d98
+All local Lean checks passed in 693.92 s.
+      694.22 real       378.49 user       287.42 sys
+          3544055808  maximum resident set size
                    0  average shared memory size
                    0  average unshared data size
                    0  average unshared stack size
-            36907810  page reclaims
-               87206  page faults
+            37290263  page reclaims
+             2234419  page faults
                    0  swaps
                    0  block input operations
                    0  block output operations
                    0  messages sent
                    0  messages received
                    0  signals received
-              323329  voluntary context switches
-             4786713  involuntary context switches
-          2298476336  instructions retired
-           753173925  cycles elapsed
-            16843160  peak memory footprint
-Ended 2026-12-25T16:46:52.686565Z (elapsed 363.73s, exit 0)
+              429723  voluntary context switches
+             8148584  involuntary context switches
+          2454279512  instructions retired
+          1127233764  cycles elapsed
+            16957848  peak memory footprint
+Ended 2026-12-26T09:45:20.061983Z (elapsed 694.24s, exit 0)

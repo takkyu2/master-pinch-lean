@@ -110,7 +110,6 @@ theorem analytic_disk (ha : 0 < a) (hC : 0 < C) (hv : 0 < v)
     rw [mul_comm]
     exact ((lt_div_iff₀ (by positivity : 0 < 2*a)).mp h₁.2).le
   obtain ⟨hf,hb⟩ := retarded_analytic hC ha hn.1 hn.2.le hv'.2.le hsmall hD hD' hd hc
-  exact make_disk ha hn.1 hf hb fun p hp => hg p
-    (hp.trans_lt (by nlinarith [hn.1]))
+  exact make_disk ha hn.1 hf hb hg
 
 end Pinch

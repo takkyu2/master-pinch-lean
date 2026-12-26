@@ -100,12 +100,12 @@ def Channel (C v a : ℝ) (r : ℕ) (j : ℝ → ℂ) (h : ℂ → ℂ) :=
   ∀ t : ℝ, 0 < t → ‖j t‖ ≤ C * min 1 (exp (v * (t - 8*a*r)))
 /-- Laplace transform of a retarded commutator function j on (0, ∞) at frequency ν. -/
 def retarded (j : ℝ → ℂ) (ν : ℝ) := ∫ t in Ioi (0:ℝ), (↑(exp (-(ν*t))) : ℂ) * j t
-/-- Analytic contact term D plus a linearly growing distance-shell expansion of retarded channels. -/
+/-- Analytic contact term D plus a linearly growing distance-shell expansion of retarded channels on the cone |p| ≤ a ν. -/
 def Conical (μ : Measure ℝ) (s : ℝ → Measure ℝ) (a C v : ℝ) :=
   ∃ (d : ℕ → ℕ) (J : ∀ r, Fin (d r) → ℝ → ℂ)
     (H : ∀ r, Fin (d r) → ℂ → ℂ) (D : ℂ → ℂ), DifferentiableOn ℂ D (Metric.ball 0 1) ∧
     (∀ z : ℂ, ‖z‖ < 1 → ‖D z‖ ≤ C) ∧ (∀ r : ℕ, (d r:ℝ) ≤ C * (r+1)) ∧ (∀ r i, Channel C v a r (J r i) (H r i)) ∧
-    ∀ᶠ ν in 𝓝[>] (0:ℝ), ∀ p : ℝ, |p| < 1 → ↑(response μ s ν p) = D p + ∑' r, ∑ i, H r i p * retarded (J r i) ν
+    ∀ᶠ ν in 𝓝[>] (0:ℝ), ∀ p : ℝ, |p| ≤ a*ν → ↑(response μ s ν p) = D p + ∑' r, ∑ i, H r i p * retarded (J r i) ν
 
 open scoped Matrix
 /-- Finite-volume Hermitian Hamiltonian H ≥ 0 with unitary eigenbasis U, energies E ≥ 0, and unit ground vector ψ. -/

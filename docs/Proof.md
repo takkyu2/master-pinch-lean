@@ -241,10 +241,11 @@ lifting, and uniform generator locality, reducing `SquareLimit` to
 [`Pinch/Grid.lean`](../Pinch/Grid.lean),
 [`Pinch/Torus.lean`](../Pinch/Torus.lean), and
 [`Pinch/Closed.lean`](../Pinch/Closed.lean) sum the Laplace-transformed shell
-estimates to obtain a coarse $O(\nu^{-3})$ bound on an analytic disk of radius
-proportional to $\nu$, and pass to an even analytic limit along the real
-Fourier grid without requiring shellwise complex convergence (`cone_to_disk`,
-`operator_disk`, `closed_system`).
+estimates on the cone $\lvert p \rvert \le a \nu$ (where the `Channel` decay
+bounds guarantee absolute summability of the shell series) to obtain a coarse
+$O(\nu^{-3})$ bound on an analytic disk of radius proportional to $\nu$, and
+pass to an even analytic limit along the real Fourier grid without requiring
+shellwise complex convergence (`cone_to_disk`, `operator_disk`, `closed_system`).
 
 ---
 

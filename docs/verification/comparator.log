@@ -1,4 +1,4 @@
-Started 2026-12-25T16:46:52.686948Z
+Started 2026-12-26T09:45:20.063341Z
 Local external checker: con-ron --jobs=2 --verified
 WARNING: Sandbox disabled, this run is not trustworthy.
 Resolving dependencies
@@ -97,22 +97,22 @@ con-ron kernel accepts the solution
 Running Lean default kernel on solution
 Lean default kernel accepts the solution
 Your solution is okay!
-      170.48 real       136.12 user        15.17 sys
-          6026248192  maximum resident set size
+      341.82 real       150.32 user        36.22 sys
+          4617846784  maximum resident set size
                    0  average shared memory size
                    0  average unshared data size
                    0  average unshared stack size
-             1151684  page reclaims
-               59316  page faults
+              955742  page reclaims
+             1358072  page faults
                    0  swaps
                    0  block input operations
                    0  block output operations
                    0  messages sent
                    0  messages received
                    0  signals received
-              271970  voluntary context switches
-              344930  involuntary context switches
-            92841146  instructions retired
-            64812978  cycles elapsed
-             2294120  peak memory footprint
-Ended 2026-12-25T16:49:43.187775Z (elapsed 170.50s, exit 0)
+              337664  voluntary context switches
+             1730713  involuntary context switches
+            95331346  instructions retired
+            52571380  cycles elapsed
+             2277736  peak memory footprint
+Ended 2026-12-26T09:51:01.901053Z (elapsed 341.84s, exit 0)

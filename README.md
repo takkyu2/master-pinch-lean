@@ -225,7 +225,7 @@ All 81 public theorems in [`Solution.lean`](Solution.lean) are listed in
 [`comparator.json`](comparator.json) and independently specified in
 [`Challenge.lean`](Challenge.lean) in the `Pinch` namespace.
 [`Challenge.lean`](Challenge.lean) imports only `Mathlib` (982 physical lines,
-75,809 bytes) and places a single intentional `by sorry` placeholder at each of
+75,839 bytes) and places a single intentional `by sorry` placeholder at each of
 the 81 theorem slots. [`Solution.lean`](Solution.lean) proves all 81 targets
 from [`Pinch/Defs.lean`](Pinch/Defs.lean) and 130 proof modules under
 [`Pinch/`](Pinch/) without importing `Challenge.lean`, contains zero `sorry`
@@ -278,7 +278,7 @@ and $X_B = X_{S_B}$, $M_B = m_1(S_B)$ for a probe spectrum $S_B$.
 | [`peierls_response`](Challenge.lean#L668) | Expresses the finite-volume longitudinal Ward response as the divided-phase contact term plus the retarded bond-current Laplace transform. | [Solution](Solution.lean#L361) |
 | [`current_representation`](Challenge.lean#L592) | Recovers $K = 2 \int E^{-1}\thinspace dj$, $D = 0$, and $d\lambda = \pi\thinspace dj/E$ from `Pinched ((K - χ_j(iν))/ν)` on a positive-energy current measure $j$. | [Solution](Solution.lean#L254) |
 | [`finite_propagation`](Challenge.lean#L654) | Proves a finite-speed Lieb–Robinson commutator bound with velocity $2 J L e^R$ for bounded skew-adjoint generators in a $C^\ast$-algebra. | [Solution](Solution.lean#L342) |
-| [`cone_to_disk`](Challenge.lean#L564) | Converts a linearly growing retarded shell expansion (`Conical`) into an even analytic momentum disk (`LocalDisk`). | [Solution](Solution.lean#L222) |
+| [`cone_to_disk`](Challenge.lean#L564) | Converts a linearly growing retarded shell expansion on the cone $\lvert p \rvert \le a\nu$ (`Conical`, where the channel bounds guarantee absolute summability) into an even analytic momentum disk (`LocalDisk`). | [Solution](Solution.lean#L222) |
 | [`operator_disk`](Challenge.lean#L659) | Derives `LocalDisk` directly from finite-volume short-range generators (`BoxLimit`) and real-axis convergence on torus momenta. | [Solution](Solution.lean#L350) |
 | [`closed_system`](Challenge.lean#L681) | Derives the optical representation, $m_1(S_p) \le C^2 p^2$, and `LocalDisk` from `ClosedSystem` and two-sided infrared bounds. | [Solution](Solution.lean#L375) |
 | [`master_pinch`](Challenge.lean#L693) | Assembles the cumulative optical bands, logarithmic pulse bounds, equal-time density lower bound, high-energy static susceptibility decay, and strong limits under `ClosedSystem`. | [Solution](Solution.lean#L388) |
@@ -452,7 +452,7 @@ in [`docs/Proof.md`](docs/Proof.md) and indexed in topological order in
 
 ## Repository layout
 
-- [`Challenge.lean`](Challenge.lean) — self-contained Mathlib-only specification of all 109 model definitions and 81 comparison targets (982 lines, 75,809 bytes).
+- [`Challenge.lean`](Challenge.lean) — self-contained Mathlib-only specification of all 109 model definitions and 81 comparison targets (982 lines, 75,839 bytes).
 - [`Solution.lean`](Solution.lean) — public proof entry point exposing all 81 verified theorems in `Pinch`.
 - [`Pinch/`](Pinch/) — 131 modules (`Pinch/Defs.lean` plus 130 proof modules), all reachable from `Solution.lean`.
 - [`Axioms.lean`](Axioms.lean) — axiom audit printing `#print axioms` for all 81 comparison targets.

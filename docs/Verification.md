@@ -9,17 +9,17 @@
 [Input manifest](verification/sources.sha256)
 
 This document records the local verification executed on this standalone
-repository on 2026-12-25 UTC (`16:40:48` to `16:49:43` UTC) on an arm64 macOS
+repository on 2026-12-26 UTC (`09:33:45` to `09:51:01` UTC) on an arm64 macOS
 host. Both runs verified the exact 136 Lean source files (`Lean SHA256:
-a64be744...`) and 147 verification inputs (`Inputs SHA256: da4d19da...`): a
+f4b3ca68...`) and 147 verification inputs (`Inputs SHA256: 591d8aec...`): a
 complete clean two-worker build and declaration audit
 ([`scripts/verify.sh`](../scripts/verify.sh)) with each Lean worker restricted
 to a single thread (`weakLeanArgs = ["-j1"]`) ran first, followed immediately
 by the dual-kernel export comparison
 ([`scripts/compare.sh`](../scripts/compare.sh)) on the freshly built
-`a64be744...` artifacts. The recorded
+`f4b3ca68...` artifacts. The recorded
 [`docs/verification/build.log`](verification/build.log) reports identical file
-and byte counts (`157` files, `1,045,550` bytes) at both the start and end of
+and byte counts (`157` files, `1,046,399` bytes) at both the start and end of
 the clean build. All 147 verification inputs match
 [`docs/verification/sources.sha256`](verification/sources.sha256) under
 `python3 -B scripts/check.py --manifest` and pass the `PalomarSubmission`
@@ -34,13 +34,13 @@ simultaneous sum across concurrent workers or a Linux cgroup limit.
 
 | Stage | Elapsed time | Outcome |
 | --- | ---: | --- |
-| Cached Mathlib preflight | 20.15 s | All 9 pinned dependency trees clean; cached Mathlib up to date |
-| Independent `Challenge` build | 15.60 s | 18,252 jobs; expected `sorry` warnings only at the 81 statement slots |
-| `Solution` and all 131 imported `Pinch/` modules | 289.36 s | 18,514 jobs; 132 modules built, 0 warnings |
-| Module, declaration, and interface audit | 20.12 s | All 109 model definitions and 81 targets match; 1,872 distinct names audited |
-| [`VERIFY_JOBS=2 ./scripts/verify.sh`](verification/build.log) (total) | 363.73 s | Exit status 0 (`16:40:48–16:46:52` UTC); peak RSS 5,881,856,000 bytes (5.48 GiB) |
-| [`./scripts/compare.sh`](verification/comparator.log) (total) | 170.50 s | Exit status 0 (`16:46:52–16:49:43` UTC); peak RSS 6,026,248,192 bytes (5.61 GiB) |
-| Combined local verification | 534.23 s | 8.90 minutes total |
+| Cached Mathlib preflight | 23.16 s | All 9 pinned dependency trees clean; cached Mathlib up to date |
+| Independent `Challenge` build | 23.05 s | 18,252 jobs; expected `sorry` warnings only at the 81 statement slots |
+| `Solution` and all 131 imported `Pinch/` modules | 491.73 s | 18,514 jobs; 132 modules built, 0 warnings |
+| Module, declaration, and interface audit | 127.08 s | All 109 model definitions and 81 targets match; 1,872 distinct names audited |
+| [`VERIFY_JOBS=2 ./scripts/verify.sh`](verification/build.log) (total) | 694.24 s | Exit status 0 (`09:33:45–09:45:20` UTC); peak RSS 3,544,055,808 bytes (3.30 GiB) |
+| [`./scripts/compare.sh`](verification/comparator.log) (total) | 341.84 s | Exit status 0 (`09:45:20–09:51:01` UTC); peak RSS 4,617,846,784 bytes (4.30 GiB) |
+| Combined local verification | 1,036.08 s | 17.27 minutes total |
 
 The first four rows are sub-stages inside `scripts/verify.sh`. Using the
 monotonic line-receipt timestamps recorded in
@@ -49,9 +49,9 @@ output buffering):
 
 * `con-ron --jobs=2 --verified` accepted all **58,633 exported declarations**
   (alongside 30 in-process `Lean.Syntax` records folded by `con-ron`) in
-  approximately **30.88 s** (`+90.28 s` to `+121.16 s`).
-* Lean's default kernel accepted the same export in approximately **48.82 s**
-  (`+121.16 s` to `+169.98 s`), finishing with `Your solution is okay!`.
+  approximately **36.43 s** (`+252.89 s` to `+289.32 s`).
+* Lean's default kernel accepted the same export in approximately **52.47 s**
+  (`+289.32 s` to `+341.79 s`), finishing with `Your solution is okay!`.
 
 ## Dependency closures and axioms
 
@@ -160,10 +160,10 @@ Lean core dependencies) reachable from the 1,872 distinct local declarations in
 | Mathlib | `v4.36.0`, commit `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` |
 | `LICENSE` SHA-256 | `cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30` (verbatim Apache-2.0) |
 | `con-ron` binary SHA-256 | `7465bff67f9fdb1313bae4ad3cd32a876b8271bd09143e28c78ed452649fa6b3` |
-| `Lean SHA256` (136 Lean files) | `a64be7446b161a5048e38a0ebeba856dfe9de09f36d796d0e0f17f2ac0f231f2` |
-| `Inputs SHA256` (147 verification inputs) | `da4d19da085bdb469bc8be14414deed4f16c351e26daf816c8376ed8347d7814` |
-| Lean source inventory | 136 files, 16,188 physical lines, 765,064 bytes; every file starts with `module`; longest file `Challenge.lean` at 982 physical lines |
-| `Challenge.lean` | 982 physical lines, 75,809 bytes; sole import `public import Mathlib` |
+| `Lean SHA256` (136 Lean files) | `f4b3ca68958c03265f4959606f98836bdf6222a4cb2eb215671f1bbba0ab9899` |
+| `Inputs SHA256` (147 verification inputs) | `591d8aecda64ec2e6e9bb007a87cb46c7e6cdd51b4d29453adc15dbcf64d5d98` |
+| Lean source inventory | 136 files, 16,187 physical lines, 765,070 bytes; every file starts with `module`; longest file `Challenge.lean` at 982 physical lines |
+| `Challenge.lean` | 982 physical lines, 75,839 bytes; sole import `public import Mathlib` |
 
 The manifest [`docs/verification/sources.sha256`](verification/sources.sha256)
 lists all 147 verification inputs in path order: all 136 Lean files plus the 11
@@ -181,7 +181,7 @@ at commit `063828e4d5a13cb3a5f7a5f853b3c320e2d980dc`, we ran its metadata
 validator (`submission_contract.py`), source inspector
 (`source_requirements.py`), comparator and manifest checks
 (`verify_submission.py`), and live ORCID record validation
-(`orcid_validation.py`, verified `2026-12-25T16:51:08Z`) locally against this
+(`orcid_validation.py`, verified `2026-12-26T09:52:06Z`) locally against this
 standalone repository. As recorded in
 [`docs/verification/registry.log`](verification/registry.log), all checks
 passed: `v0.4` metadata (`original`, `substantive-development`), ORCID
@@ -190,7 +190,7 @@ passed: `v0.4` metadata (`original`, `substantive-development`), ORCID
 `external_kernels`, verbatim official Apache-2.0 `LICENSE` (`cfc7749b96...`)
 matching `CITATION.cff` and `formalization.yaml`, 9 pinned packages matching
 Mathlib's manifest, and 136 `module` Lean files with `Challenge.lean` (982
-lines, 75,809 bytes, importing only `Mathlib`) within Palomar's 1,000-line /
+lines, 75,839 bytes, importing only `Mathlib`) within Palomar's 1,000-line /
 100 KiB hard cap (exceeding only the preferred 300-line / 32 KiB advisory
 review-surface bound).
 

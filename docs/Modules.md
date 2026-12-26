@@ -7,7 +7,7 @@
 The public entry points are [`Challenge.lean`](../Challenge.lean) and
 [`Solution.lean`](../Solution.lean). The table below lists all 131 modules
 under [`Pinch/`](../Pinch/) in topological order so that every module's direct
-dependencies appear before it. Together they total 14,104 physical
+dependencies appear before it. Together they total 14,103 physical
 lines, and all 131 modules are reachable from [`Solution.lean`](../Solution.lean)
 to prove the 81 comparison targets. Auxiliary verification drivers reside in
 [`Axioms.lean`](../Axioms.lean), [`scripts/Interface.lean`](../scripts/Interface.lean),
@@ -60,7 +60,7 @@ and [`scripts/Downstream.lean`](../scripts/Downstream.lean).
 | 41 | [PureAtoms](../Pinch/PureAtoms.lean) | 34 | [Discrete](../Pinch/Discrete.lean) | Countable support and singularity to Lebesgue measure for the dyadic and reciprocal examples |
 | 42 | [Retarded](../Pinch/Retarded.lean) | 74 | [Local](../Pinch/Local.lean) | Exponential time decay and geometric shell bounds for retarded commutator channels |
 | 43 | [Worldline](../Pinch/Worldline.lean) | 127 | [Pulse](../Pinch/Pulse.lean) | Centered characteristic curvature, interval variance, and polarization for block covariances |
-| 44 | [Cone](../Pinch/Cone.lean) | 116 | [Retarded](../Pinch/Retarded.lean) | Summing retarded shell expansions into analytic functions to prove cone_to_disk |
+| 44 | [Cone](../Pinch/Cone.lean) | 115 | [Retarded](../Pinch/Retarded.lean) | Summing retarded shell expansions on the cone $\lvert p \rvert \le a \nu$ into analytic functions to prove cone_to_disk |
 | 45 | [Frequency](../Pinch/Frequency.lean) | 73 | [Worldline](../Pinch/Worldline.lean) | Spectral amplitude and phase-power measurability for abstract random-phase processes |
 | 46 | [Lines](../Pinch/Lines.lean) | 57 | [Probe](../Pinch/Probe.lean) | Finite-volume positive-energy spectral measures and trace identities in an eigenbasis |
 | 47 | [Log](../Pinch/Log.lean) | 179 | [Cutoff](../Pinch/Cutoff.lean) | Logarithmic pulse bounds with uniform endpoints, limit envelopes, and strong-limit slopes |
